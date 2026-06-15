@@ -1,0 +1,262 @@
+2026-06-15 20:54:37 INFO  [main]
+                c.m.MoneyTransferApplication.logStarting:50 - Starting MoneyTransferApplication using Java 17.0.12 with PID 6672 (E:\Work\Money_Transfer_System (2)\backend\target\classes started by Ajay in E:\Work\Money_Transfer_System (2)\backend)
+2026-06-15 20:54:37 DEBUG [main]
+                c.m.MoneyTransferApplication.logStarting:51 - Running with Spring Boot v3.2.0, Spring v6.1.1
+2026-06-15 20:54:37 INFO  [main]
+                c.m.MoneyTransferApplication.logStartupProfileInfo:653 - No active profile set, falling back to 1 default profile: "default"
+2026-06-15 20:54:39 INFO  [main]
+                o.s.d.r.c.RepositoryConfigurationDelegate.registerRepositoriesIn:139 - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-15 20:54:39 INFO  [main]
+                o.s.d.r.c.RepositoryConfigurationDelegate.registerRepositoriesIn:208 - Finished Spring Data repository scanning in 65 ms. Found 2 JPA repository interfaces.
+2026-06-15 20:54:41 INFO  [main]
+                o.s.b.w.e.tomcat.TomcatWebServer.initialize:108 - Tomcat initialized with port 8080 (http)
+2026-06-15 20:54:41 INFO  [main]
+                o.a.coyote.http11.Http11NioProtocol.log:173 - Initializing ProtocolHandler ["http-nio-8080"]
+2026-06-15 20:54:41 INFO  [main]
+                o.a.catalina.core.StandardService.log:173 - Starting service [Tomcat]
+2026-06-15 20:54:41 INFO  [main]
+                o.a.catalina.core.StandardEngine.log:173 - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2026-06-15 20:54:41 INFO  [main]
+                o.a.c.c.C.[Tomcat].[localhost].[/].log:173 - Initializing Spring embedded WebApplicationContext
+2026-06-15 20:54:41 INFO  [main]
+                o.s.b.w.s.c.ServletWebServerApplicationContext.prepareWebApplicationContext:296 - Root WebApplicationContext: initialization completed in 3566 ms
+2026-06-15 20:54:42 INFO  [main]
+                o.s.o.j.p.SpringPersistenceUnitInfo.addTransformer:87 - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-15 20:54:43 INFO  [main]
+                com.zaxxer.hikari.HikariDataSource.getConnection:110 - HikariPool-1 - Starting...
+2026-06-15 20:54:43 INFO  [main]
+                com.zaxxer.hikari.pool.HikariPool.checkFailFast:565 - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1a06602f
+2026-06-15 20:54:43 INFO  [main]
+                com.zaxxer.hikari.HikariDataSource.getConnection:123 - HikariPool-1 - Start completed.
+2026-06-15 20:54:44 WARN  [main]
+                org.hibernate.orm.deprecation.constructDialect:152 - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-15 20:54:45 INFO  [main]
+                o.s.o.j.LocalContainerEntityManagerFactoryBean.buildNativeEntityManagerFactory:437 - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-15 20:54:47 WARN  [main]
+                o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration.openEntityManagerInViewInterceptor:232 - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-15 20:54:48 INFO  [main]
+                o.s.s.web.DefaultSecurityFilterChain.<init>:54 - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@633dce39, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@4dd28982, org.springframework.security.web.context.SecurityContextHolderFilter@39d4f046, org.springframework.security.web.header.HeaderWriterFilter@52d68eb9, org.springframework.web.filter.CorsFilter@1e8c741c, org.springframework.security.web.authentication.logout.LogoutFilter@51179fad, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@4f0381cd, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@6e2764c9, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@6e5106fc, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@60f70c9e, org.springframework.security.web.access.ExceptionTranslationFilter@54e39504, org.springframework.security.web.access.intercept.AuthorizationFilter@7959fbe3]
+2026-06-15 20:54:48 INFO  [main]
+                o.a.coyote.http11.Http11NioProtocol.log:173 - Starting ProtocolHandler ["http-nio-8080"]
+2026-06-15 20:54:48 INFO  [main]
+                o.s.b.w.e.tomcat.TomcatWebServer.start:221 - Tomcat started on port 8080 (http) with context path ''
+2026-06-15 20:54:48 INFO  [main]
+                c.m.MoneyTransferApplication.logStarted:56 - Started MoneyTransferApplication in 11.436 seconds (process running for 12.271)
+2026-06-15 20:54:48 DEBUG [main]
+                o.s.jdbc.datasource.DataSourceUtils.prepareConnectionForTransaction:188 - Setting JDBC Connection [HikariProxyConnection@877571966 wrapping com.mysql.cj.jdbc.ConnectionImpl@1a06602f] read-only
+2026-06-15 20:54:49 DEBUG [main]
+                o.s.jdbc.datasource.DataSourceUtils.resetConnectionAfterTransaction:252 - Resetting read-only flag of JDBC Connection [HikariProxyConnection@877571966 wrapping com.mysql.cj.jdbc.ConnectionImpl@1a06602f]
+2026-06-15 21:01:06 INFO  [http-nio-8080-exec-1]
+                o.a.c.c.C.[Tomcat].[localhost].[/].log:173 - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-15 21:01:06 INFO  [http-nio-8080-exec-1]
+                o.s.web.servlet.DispatcherServlet.initServletBean:532 - Initializing Servlet 'dispatcherServlet'
+2026-06-15 21:01:06 INFO  [http-nio-8080-exec-1]
+                o.s.web.servlet.DispatcherServlet.initServletBean:554 - Completed initialization in 2 ms
+2026-06-15 21:01:06 DEBUG [http-nio-8080-exec-1]
+                o.s.security.web.FilterChainProxy.doFilterInternal:223 - Securing OPTIONS /api/accounts/login
+2026-06-15 21:01:06 WARN  [http-nio-8080-exec-1]
+                o.s.w.s.h.HandlerMappingIntrospector.logCacheMiss:454 - Cache miss for REQUEST dispatch to '/api/accounts/login' (previous null). Performing CorsConfiguration lookup. This is logged once only at WARN level, and every time at TRACE.
+2026-06-15 21:01:06 DEBUG [http-nio-8080-exec-2]
+                o.s.security.web.FilterChainProxy.doFilterInternal:223 - Securing POST /api/accounts/login
+2026-06-15 21:01:06 WARN  [http-nio-8080-exec-2]
+                o.s.w.s.h.HandlerMappingIntrospector.logCacheMiss:454 - Cache miss for REQUEST dispatch to '/api/accounts/login' (previous null). Performing MatchableHandlerMapping lookup. This is logged once only at WARN level, and every time at TRACE.
+2026-06-15 21:01:06 DEBUG [http-nio-8080-exec-2]
+                o.s.security.web.FilterChainProxy.lambda$doFilterInternal$3:227 - Secured POST /api/accounts/login
+2026-06-15 21:01:06 INFO  [http-nio-8080-exec-2]
+                c.m.aspect.LoggingAspect.logBefore:18 - Entering: authenticate with arguments: [ACC002, Bob$123]
+2026-06-15 21:01:06 DEBUG [http-nio-8080-exec-2]
+                o.s.jdbc.datasource.DataSourceUtils.prepareConnectionForTransaction:188 - Setting JDBC Connection [HikariProxyConnection@423371782 wrapping com.mysql.cj.jdbc.ConnectionImpl@1a06602f] read-only
+2026-06-15 21:01:06 DEBUG [http-nio-8080-exec-2]
+                o.s.jdbc.datasource.DataSourceUtils.resetConnectionAfterTransaction:252 - Resetting read-only flag of JDBC Connection [HikariProxyConnection@423371782 wrapping com.mysql.cj.jdbc.ConnectionImpl@1a06602f]
+2026-06-15 21:01:06 INFO  [http-nio-8080-exec-2]
+                c.m.aspect.LoggingAspect.logAfter:23 - Exiting: authenticate with result: false
+2026-06-15 21:01:06 DEBUG [http-nio-8080-exec-2]
+                o.s.s.w.a.AnonymousAuthenticationFilter.defaultWithAnonymous:119 - Set SecurityContextHolder to anonymous SecurityContext
+2026-06-15 21:01:13 DEBUG [http-nio-8080-exec-3]
+                o.s.security.web.FilterChainProxy.doFilterInternal:223 - Securing POST /api/accounts/login
+2026-06-15 21:01:13 DEBUG [http-nio-8080-exec-3]
+                o.s.security.web.FilterChainProxy.lambda$doFilterInternal$3:227 - Secured POST /api/accounts/login
+2026-06-15 21:01:13 INFO  [http-nio-8080-exec-3]
+                c.m.aspect.LoggingAspect.logBefore:18 - Entering: authenticate with arguments: [ACC002, Bob@123]
+2026-06-15 21:01:13 DEBUG [http-nio-8080-exec-3]
+                o.s.jdbc.datasource.DataSourceUtils.prepareConnectionForTransaction:188 - Setting JDBC Connection [HikariProxyConnection@1759751915 wrapping com.mysql.cj.jdbc.ConnectionImpl@1a06602f] read-only
+2026-06-15 21:01:13 DEBUG [http-nio-8080-exec-3]
+                o.s.jdbc.datasource.DataSourceUtils.resetConnectionAfterTransaction:252 - Resetting read-only flag of JDBC Connection [HikariProxyConnection@1759751915 wrapping com.mysql.cj.jdbc.ConnectionImpl@1a06602f]
+2026-06-15 21:01:13 INFO  [http-nio-8080-exec-3]
+                c.m.aspect.LoggingAspect.logAfter:23 - Exiting: authenticate with result: true
+2026-06-15 21:01:13 DEBUG [http-nio-8080-exec-3]
+                o.s.s.w.a.AnonymousAuthenticationFilter.defaultWithAnonymous:119 - Set SecurityContextHolder to anonymous SecurityContext
+2026-06-15 21:01:13 DEBUG [http-nio-8080-exec-4]
+                o.s.security.web.FilterChainProxy.doFilterInternal:223 - Securing OPTIONS /api/accounts/ACC002
+2026-06-15 21:01:13 DEBUG [http-nio-8080-exec-5]
+                o.s.security.web.FilterChainProxy.doFilterInternal:223 - Securing GET /api/accounts/ACC002
+2026-06-15 21:01:14 INFO  [http-nio-8080-exec-5]
+                c.m.aspect.LoggingAspect.logBefore:18 - Entering: loadUserByUsername with arguments: [ACC002]
+2026-06-15 21:01:14 DEBUG [http-nio-8080-exec-5]
+                o.s.jdbc.datasource.DataSourceUtils.prepareConnectionForTransaction:188 - Setting JDBC Connection [HikariProxyConnection@1389144428 wrapping com.mysql.cj.jdbc.ConnectionImpl@1a06602f] read-only
+2026-06-15 21:01:14 DEBUG [http-nio-8080-exec-5]
+                o.s.jdbc.datasource.DataSourceUtils.resetConnectionAfterTransaction:252 - Resetting read-only flag of JDBC Connection [HikariProxyConnection@1389144428 wrapping com.mysql.cj.jdbc.ConnectionImpl@1a06602f]
+2026-06-15 21:01:14 INFO  [http-nio-8080-exec-5]
+                c.m.aspect.LoggingAspect.logAfter:23 - Exiting: loadUserByUsername with result: org.springframework.security.core.userdetails.User [Username=ACC002, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]]
+2026-06-15 21:01:14 DEBUG [http-nio-8080-exec-5]
+                o.s.s.a.d.DaoAuthenticationProvider.createSuccessAuthentication:199 - Authenticated user
+2026-06-15 21:01:14 DEBUG [http-nio-8080-exec-5]
+                o.s.s.w.a.w.BasicAuthenticationFilter.doFilterInternal:192 - Set SecurityContextHolder to UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=ACC002, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=null], Granted Authorities=[ROLE_USER]]
+2026-06-15 21:01:14 DEBUG [http-nio-8080-exec-5]
+                o.s.security.web.FilterChainProxy.lambda$doFilterInternal$3:227 - Secured GET /api/accounts/ACC002
+2026-06-15 21:01:14 INFO  [http-nio-8080-exec-5]
+                c.m.aspect.LoggingAspect.logBefore:18 - Entering: findById with arguments: [ACC002]
+2026-06-15 21:01:14 DEBUG [http-nio-8080-exec-5]
+                o.s.jdbc.datasource.DataSourceUtils.prepareConnectionForTransaction:188 - Setting JDBC Connection [HikariProxyConnection@359412425 wrapping com.mysql.cj.jdbc.ConnectionImpl@1a06602f] read-only
+2026-06-15 21:01:14 DEBUG [http-nio-8080-exec-5]
+                o.s.jdbc.datasource.DataSourceUtils.resetConnectionAfterTransaction:252 - Resetting read-only flag of JDBC Connection [HikariProxyConnection@359412425 wrapping com.mysql.cj.jdbc.ConnectionImpl@1a06602f]
+2026-06-15 21:01:14 INFO  [http-nio-8080-exec-5]
+                c.m.aspect.LoggingAspect.logAfter:23 - Exiting: findById with result: Optional[Account(id=ACC002, holderName=Bob, balance=2000.0000, status=ACTIVE, version=4, lastUpdated=2026-02-13T08:58:35.703652Z, password=$2a$10$AiYU16/.41e9yDDQZnmL0O/adCPU3FCh7lAtabY4DjlErtFPfF6QG)]
+2026-06-15 21:02:48 DEBUG [http-nio-8080-exec-7]
+                o.s.security.web.FilterChainProxy.doFilterInternal:223 - Securing GET /api/accounts/ACC002
+2026-06-15 21:02:48 INFO  [http-nio-8080-exec-7]
+                c.m.aspect.LoggingAspect.logBefore:18 - Entering: loadUserByUsername with arguments: [ACC002]
+2026-06-15 21:02:48 DEBUG [http-nio-8080-exec-7]
+                o.s.jdbc.datasource.DataSourceUtils.prepareConnectionForTransaction:188 - Setting JDBC Connection [HikariProxyConnection@1752822245 wrapping com.mysql.cj.jdbc.ConnectionImpl@1a06602f] read-only
+2026-06-15 21:02:48 DEBUG [http-nio-8080-exec-7]
+                o.s.jdbc.datasource.DataSourceUtils.resetConnectionAfterTransaction:252 - Resetting read-only flag of JDBC Connection [HikariProxyConnection@1752822245 wrapping com.mysql.cj.jdbc.ConnectionImpl@1a06602f]
+2026-06-15 21:02:48 INFO  [http-nio-8080-exec-7]
+                c.m.aspect.LoggingAspect.logAfter:23 - Exiting: loadUserByUsername with result: org.springframework.security.core.userdetails.User [Username=ACC002, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]]
+2026-06-15 21:02:48 DEBUG [http-nio-8080-exec-7]
+                o.s.s.a.d.DaoAuthenticationProvider.createSuccessAuthentication:199 - Authenticated user
+2026-06-15 21:02:48 DEBUG [http-nio-8080-exec-7]
+                o.s.s.w.a.w.BasicAuthenticationFilter.doFilterInternal:192 - Set SecurityContextHolder to UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=ACC002, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=null], Granted Authorities=[ROLE_USER]]
+2026-06-15 21:02:48 DEBUG [http-nio-8080-exec-7]
+                o.s.security.web.FilterChainProxy.lambda$doFilterInternal$3:227 - Secured GET /api/accounts/ACC002
+2026-06-15 21:02:48 INFO  [http-nio-8080-exec-7]
+                c.m.aspect.LoggingAspect.logBefore:18 - Entering: findById with arguments: [ACC002]
+2026-06-15 21:02:48 DEBUG [http-nio-8080-exec-7]
+                o.s.jdbc.datasource.DataSourceUtils.prepareConnectionForTransaction:188 - Setting JDBC Connection [HikariProxyConnection@1231750289 wrapping com.mysql.cj.jdbc.ConnectionImpl@1a06602f] read-only
+2026-06-15 21:02:48 DEBUG [http-nio-8080-exec-7]
+                o.s.jdbc.datasource.DataSourceUtils.resetConnectionAfterTransaction:252 - Resetting read-only flag of JDBC Connection [HikariProxyConnection@1231750289 wrapping com.mysql.cj.jdbc.ConnectionImpl@1a06602f]
+2026-06-15 21:02:48 INFO  [http-nio-8080-exec-7]
+                c.m.aspect.LoggingAspect.logAfter:23 - Exiting: findById with result: Optional[Account(id=ACC002, holderName=Bob, balance=2000.0000, status=ACTIVE, version=4, lastUpdated=2026-02-13T08:58:35.703652Z, password=$2a$10$AiYU16/.41e9yDDQZnmL0O/adCPU3FCh7lAtabY4DjlErtFPfF6QG)]
+2026-06-15 21:02:57 DEBUG [http-nio-8080-exec-8]
+                o.s.security.web.FilterChainProxy.doFilterInternal:223 - Securing OPTIONS /api/transfers
+2026-06-15 21:02:57 DEBUG [http-nio-8080-exec-9]
+                o.s.security.web.FilterChainProxy.doFilterInternal:223 - Securing POST /api/transfers
+2026-06-15 21:02:57 INFO  [http-nio-8080-exec-9]
+                c.m.aspect.LoggingAspect.logBefore:18 - Entering: loadUserByUsername with arguments: [ACC002]
+2026-06-15 21:02:57 DEBUG [http-nio-8080-exec-9]
+                o.s.jdbc.datasource.DataSourceUtils.prepareConnectionForTransaction:188 - Setting JDBC Connection [HikariProxyConnection@946149319 wrapping com.mysql.cj.jdbc.ConnectionImpl@1a06602f] read-only
+2026-06-15 21:02:57 DEBUG [http-nio-8080-exec-9]
+                o.s.jdbc.datasource.DataSourceUtils.resetConnectionAfterTransaction:252 - Resetting read-only flag of JDBC Connection [HikariProxyConnection@946149319 wrapping com.mysql.cj.jdbc.ConnectionImpl@1a06602f]
+2026-06-15 21:02:57 INFO  [http-nio-8080-exec-9]
+                c.m.aspect.LoggingAspect.logAfter:23 - Exiting: loadUserByUsername with result: org.springframework.security.core.userdetails.User [Username=ACC002, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]]
+2026-06-15 21:02:57 DEBUG [http-nio-8080-exec-9]
+                o.s.s.a.d.DaoAuthenticationProvider.createSuccessAuthentication:199 - Authenticated user
+2026-06-15 21:02:57 DEBUG [http-nio-8080-exec-9]
+                o.s.s.w.a.w.BasicAuthenticationFilter.doFilterInternal:192 - Set SecurityContextHolder to UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=ACC002, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=null], Granted Authorities=[ROLE_USER]]
+2026-06-15 21:02:57 DEBUG [http-nio-8080-exec-9]
+                o.s.security.web.FilterChainProxy.lambda$doFilterInternal$3:227 - Secured POST /api/transfers
+2026-06-15 21:02:57 INFO  [http-nio-8080-exec-9]
+                c.m.aspect.LoggingAspect.logBefore:18 - Entering: transfer with arguments: [com.moneytransfersystem.domain.dtos.TransferRequest@726ab406]
+2026-06-15 21:02:57 INFO  [http-nio-8080-exec-9]
+                c.m.service.TransferService.transfer:97 - Transfer success | class=TransferService | method=transfer | txId=435e1f04-f05b-472c-9179-84e60b022e0b | fromAccountId=ACC002 | toAccountId=ACC001 | amount=200
+2026-06-15 21:02:57 INFO  [http-nio-8080-exec-9]
+                c.m.aspect.LoggingAspect.logAfter:23 - Exiting: transfer with result: TransactionLog(id=435e1f04-f05b-472c-9179-84e60b022e0b, fromAccountId=ACC002, toAccountId=ACC001, amount=200, status=SUCCESS, failureReason=null, idempotencyKey=e3e45018-199f-4d38-8e53-5885d39cd0c1, createdOn=2026-06-15T15:32:57.907093300Z, remarks=)
+2026-06-15 21:02:58 DEBUG [http-nio-8080-exec-10]
+                o.s.security.web.FilterChainProxy.doFilterInternal:223 - Securing GET /api/accounts/ACC002
+2026-06-15 21:02:58 INFO  [http-nio-8080-exec-10]
+                c.m.aspect.LoggingAspect.logBefore:18 - Entering: loadUserByUsername with arguments: [ACC002]
+2026-06-15 21:02:58 DEBUG [http-nio-8080-exec-10]
+                o.s.jdbc.datasource.DataSourceUtils.prepareConnectionForTransaction:188 - Setting JDBC Connection [HikariProxyConnection@1325823629 wrapping com.mysql.cj.jdbc.ConnectionImpl@1a06602f] read-only
+2026-06-15 21:02:58 DEBUG [http-nio-8080-exec-10]
+                o.s.jdbc.datasource.DataSourceUtils.resetConnectionAfterTransaction:252 - Resetting read-only flag of JDBC Connection [HikariProxyConnection@1325823629 wrapping com.mysql.cj.jdbc.ConnectionImpl@1a06602f]
+2026-06-15 21:02:58 INFO  [http-nio-8080-exec-10]
+                c.m.aspect.LoggingAspect.logAfter:23 - Exiting: loadUserByUsername with result: org.springframework.security.core.userdetails.User [Username=ACC002, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]]
+2026-06-15 21:02:58 DEBUG [http-nio-8080-exec-10]
+                o.s.s.a.d.DaoAuthenticationProvider.createSuccessAuthentication:199 - Authenticated user
+2026-06-15 21:02:58 DEBUG [http-nio-8080-exec-10]
+                o.s.s.w.a.w.BasicAuthenticationFilter.doFilterInternal:192 - Set SecurityContextHolder to UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=ACC002, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=null], Granted Authorities=[ROLE_USER]]
+2026-06-15 21:02:58 DEBUG [http-nio-8080-exec-10]
+                o.s.security.web.FilterChainProxy.lambda$doFilterInternal$3:227 - Secured GET /api/accounts/ACC002
+2026-06-15 21:02:58 INFO  [http-nio-8080-exec-10]
+                c.m.aspect.LoggingAspect.logBefore:18 - Entering: findById with arguments: [ACC002]
+2026-06-15 21:02:58 DEBUG [http-nio-8080-exec-10]
+                o.s.jdbc.datasource.DataSourceUtils.prepareConnectionForTransaction:188 - Setting JDBC Connection [HikariProxyConnection@1784289620 wrapping com.mysql.cj.jdbc.ConnectionImpl@1a06602f] read-only
+2026-06-15 21:02:58 DEBUG [http-nio-8080-exec-10]
+                o.s.jdbc.datasource.DataSourceUtils.resetConnectionAfterTransaction:252 - Resetting read-only flag of JDBC Connection [HikariProxyConnection@1784289620 wrapping com.mysql.cj.jdbc.ConnectionImpl@1a06602f]
+2026-06-15 21:02:58 INFO  [http-nio-8080-exec-10]
+                c.m.aspect.LoggingAspect.logAfter:23 - Exiting: findById with result: Optional[Account(id=ACC002, holderName=Bob, balance=1800.0000, status=ACTIVE, version=5, lastUpdated=2026-06-15T15:32:57.953895Z, password=$2a$10$AiYU16/.41e9yDDQZnmL0O/adCPU3FCh7lAtabY4DjlErtFPfF6QG)]
+2026-06-15 21:03:02 DEBUG [http-nio-8080-exec-1]
+                o.s.security.web.FilterChainProxy.doFilterInternal:223 - Securing GET /api/accounts/ACC002
+2026-06-15 21:03:02 INFO  [http-nio-8080-exec-1]
+                c.m.aspect.LoggingAspect.logBefore:18 - Entering: loadUserByUsername with arguments: [ACC002]
+2026-06-15 21:03:02 DEBUG [http-nio-8080-exec-1]
+                o.s.jdbc.datasource.DataSourceUtils.prepareConnectionForTransaction:188 - Setting JDBC Connection [HikariProxyConnection@393044751 wrapping com.mysql.cj.jdbc.ConnectionImpl@1a06602f] read-only
+2026-06-15 21:03:02 DEBUG [http-nio-8080-exec-1]
+                o.s.jdbc.datasource.DataSourceUtils.resetConnectionAfterTransaction:252 - Resetting read-only flag of JDBC Connection [HikariProxyConnection@393044751 wrapping com.mysql.cj.jdbc.ConnectionImpl@1a06602f]
+2026-06-15 21:03:02 INFO  [http-nio-8080-exec-1]
+                c.m.aspect.LoggingAspect.logAfter:23 - Exiting: loadUserByUsername with result: org.springframework.security.core.userdetails.User [Username=ACC002, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]]
+2026-06-15 21:03:02 DEBUG [http-nio-8080-exec-1]
+                o.s.s.a.d.DaoAuthenticationProvider.createSuccessAuthentication:199 - Authenticated user
+2026-06-15 21:03:02 DEBUG [http-nio-8080-exec-1]
+                o.s.s.w.a.w.BasicAuthenticationFilter.doFilterInternal:192 - Set SecurityContextHolder to UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=ACC002, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=null], Granted Authorities=[ROLE_USER]]
+2026-06-15 21:03:02 DEBUG [http-nio-8080-exec-1]
+                o.s.security.web.FilterChainProxy.lambda$doFilterInternal$3:227 - Secured GET /api/accounts/ACC002
+2026-06-15 21:03:02 INFO  [http-nio-8080-exec-1]
+                c.m.aspect.LoggingAspect.logBefore:18 - Entering: findById with arguments: [ACC002]
+2026-06-15 21:03:02 DEBUG [http-nio-8080-exec-1]
+                o.s.jdbc.datasource.DataSourceUtils.prepareConnectionForTransaction:188 - Setting JDBC Connection [HikariProxyConnection@1335943098 wrapping com.mysql.cj.jdbc.ConnectionImpl@1a06602f] read-only
+2026-06-15 21:03:02 DEBUG [http-nio-8080-exec-1]
+                o.s.jdbc.datasource.DataSourceUtils.resetConnectionAfterTransaction:252 - Resetting read-only flag of JDBC Connection [HikariProxyConnection@1335943098 wrapping com.mysql.cj.jdbc.ConnectionImpl@1a06602f]
+2026-06-15 21:03:02 INFO  [http-nio-8080-exec-1]
+                c.m.aspect.LoggingAspect.logAfter:23 - Exiting: findById with result: Optional[Account(id=ACC002, holderName=Bob, balance=1800.0000, status=ACTIVE, version=5, lastUpdated=2026-06-15T15:32:57.953895Z, password=$2a$10$AiYU16/.41e9yDDQZnmL0O/adCPU3FCh7lAtabY4DjlErtFPfF6QG)]
+2026-06-15 21:03:04 DEBUG [http-nio-8080-exec-2]
+                o.s.security.web.FilterChainProxy.doFilterInternal:223 - Securing OPTIONS /api/transfers/ACC002
+2026-06-15 21:03:04 DEBUG [http-nio-8080-exec-3]
+                o.s.security.web.FilterChainProxy.doFilterInternal:223 - Securing GET /api/transfers/ACC002
+2026-06-15 21:03:04 INFO  [http-nio-8080-exec-3]
+                c.m.aspect.LoggingAspect.logBefore:18 - Entering: loadUserByUsername with arguments: [ACC002]
+2026-06-15 21:03:04 DEBUG [http-nio-8080-exec-3]
+                o.s.jdbc.datasource.DataSourceUtils.prepareConnectionForTransaction:188 - Setting JDBC Connection [HikariProxyConnection@1111410146 wrapping com.mysql.cj.jdbc.ConnectionImpl@1a06602f] read-only
+2026-06-15 21:03:04 DEBUG [http-nio-8080-exec-3]
+                o.s.jdbc.datasource.DataSourceUtils.resetConnectionAfterTransaction:252 - Resetting read-only flag of JDBC Connection [HikariProxyConnection@1111410146 wrapping com.mysql.cj.jdbc.ConnectionImpl@1a06602f]
+2026-06-15 21:03:04 INFO  [http-nio-8080-exec-3]
+                c.m.aspect.LoggingAspect.logAfter:23 - Exiting: loadUserByUsername with result: org.springframework.security.core.userdetails.User [Username=ACC002, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]]
+2026-06-15 21:03:04 DEBUG [http-nio-8080-exec-3]
+                o.s.s.a.d.DaoAuthenticationProvider.createSuccessAuthentication:199 - Authenticated user
+2026-06-15 21:03:04 DEBUG [http-nio-8080-exec-3]
+                o.s.s.w.a.w.BasicAuthenticationFilter.doFilterInternal:192 - Set SecurityContextHolder to UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=ACC002, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=null], Granted Authorities=[ROLE_USER]]
+2026-06-15 21:03:04 DEBUG [http-nio-8080-exec-3]
+                o.s.security.web.FilterChainProxy.lambda$doFilterInternal$3:227 - Secured GET /api/transfers/ACC002
+2026-06-15 21:03:04 INFO  [http-nio-8080-exec-3]
+                c.m.aspect.LoggingAspect.logBefore:18 - Entering: getTransactionHistory with arguments: [ACC002]
+2026-06-15 21:03:04 INFO  [http-nio-8080-exec-3]
+                c.m.aspect.LoggingAspect.logAfter:23 - Exiting: getTransactionHistory with result: [TransactionLog(id=435e1f04-f05b-472c-9179-84e60b022e0b, fromAccountId=ACC002, toAccountId=ACC001, amount=200.0000, status=SUCCESS, failureReason=null, idempotencyKey=e3e45018-199f-4d38-8e53-5885d39cd0c1, createdOn=2026-06-15T15:32:57.907093Z, remarks=), TransactionLog(id=5e92a714-75de-49f8-8128-f2c7c1a11e66, fromAccountId=ACC002, toAccountId=ACC001, amount=12.0000, status=SUCCESS, failureReason=null, idempotencyKey=1d166ea0-47a7-4dd9-96ad-21e653312a1c, createdOn=2026-02-13T08:58:35.667555Z, remarks=done), TransactionLog(id=df471ac1-3fed-4525-a514-3d11053167bc, fromAccountId=ACC001, toAccountId=ACC002, amount=12.0000, status=SUCCESS, failureReason=null, idempotencyKey=37044327-eae4-42c3-8dfc-f48888422a6e, createdOn=2026-02-12T09:21:12.828004Z, remarks=adadada), TransactionLog(id=0e84b475-04ec-463d-b4f4-287a0ef34fc5, fromAccountId=ACC001, toAccountId=ACC002, amount=500.0000, status=SUCCESS, failureReason=null, idempotencyKey=82a53d0e-9c30-48a7-b57d-9da35cd3a47f, createdOn=2026-02-11T11:09:20.960593Z, remarks=null), TransactionLog(id=1eeeb080-6564-4074-9093-a6d73578c3ca, fromAccountId=ACC001, toAccountId=ACC002, amount=90000.0000, status=FAILED, failureReason=Insufficient balance, idempotencyKey=f29f33d5-c593-4d0c-a459-df1a2ed7d8e3, createdOn=2026-02-11T11:09:00.012775Z, remarks=Error: Insufficient balance), TransactionLog(id=2186dcac-20cc-43d1-96ca-1d8e8c5f5bfc, fromAccountId=ACC001, toAccountId=ACC002, amount=500.0000, status=SUCCESS, failureReason=null, idempotencyKey=ebc681df-2344-4cb1-94bd-d372a5532e4e, createdOn=2026-02-11T11:01:20.230336Z, remarks=)]
+2026-06-15 21:03:08 DEBUG [http-nio-8080-exec-4]
+                o.s.security.web.FilterChainProxy.doFilterInternal:223 - Securing GET /api/accounts/ACC002
+2026-06-15 21:03:08 INFO  [http-nio-8080-exec-4]
+                c.m.aspect.LoggingAspect.logBefore:18 - Entering: loadUserByUsername with arguments: [ACC002]
+2026-06-15 21:03:08 DEBUG [http-nio-8080-exec-4]
+                o.s.jdbc.datasource.DataSourceUtils.prepareConnectionForTransaction:188 - Setting JDBC Connection [HikariProxyConnection@960892117 wrapping com.mysql.cj.jdbc.ConnectionImpl@1a06602f] read-only
+2026-06-15 21:03:08 DEBUG [http-nio-8080-exec-4]
+                o.s.jdbc.datasource.DataSourceUtils.resetConnectionAfterTransaction:252 - Resetting read-only flag of JDBC Connection [HikariProxyConnection@960892117 wrapping com.mysql.cj.jdbc.ConnectionImpl@1a06602f]
+2026-06-15 21:03:08 INFO  [http-nio-8080-exec-4]
+                c.m.aspect.LoggingAspect.logAfter:23 - Exiting: loadUserByUsername with result: org.springframework.security.core.userdetails.User [Username=ACC002, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]]
+2026-06-15 21:03:08 DEBUG [http-nio-8080-exec-4]
+                o.s.s.a.d.DaoAuthenticationProvider.createSuccessAuthentication:199 - Authenticated user
+2026-06-15 21:03:08 DEBUG [http-nio-8080-exec-4]
+                o.s.s.w.a.w.BasicAuthenticationFilter.doFilterInternal:192 - Set SecurityContextHolder to UsernamePasswordAuthenticationToken [Principal=org.springframework.security.core.userdetails.User [Username=ACC002, Password=[PROTECTED], Enabled=true, AccountNonExpired=true, CredentialsNonExpired=true, AccountNonLocked=true, Granted Authorities=[ROLE_USER]], Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=null], Granted Authorities=[ROLE_USER]]
+2026-06-15 21:03:08 DEBUG [http-nio-8080-exec-4]
+                o.s.security.web.FilterChainProxy.lambda$doFilterInternal$3:227 - Secured GET /api/accounts/ACC002
+2026-06-15 21:03:08 INFO  [http-nio-8080-exec-4]
+                c.m.aspect.LoggingAspect.logBefore:18 - Entering: findById with arguments: [ACC002]
+2026-06-15 21:03:08 DEBUG [http-nio-8080-exec-4]
+                o.s.jdbc.datasource.DataSourceUtils.prepareConnectionForTransaction:188 - Setting JDBC Connection [HikariProxyConnection@1616414883 wrapping com.mysql.cj.jdbc.ConnectionImpl@1a06602f] read-only
+2026-06-15 21:03:08 DEBUG [http-nio-8080-exec-4]
+                o.s.jdbc.datasource.DataSourceUtils.resetConnectionAfterTransaction:252 - Resetting read-only flag of JDBC Connection [HikariProxyConnection@1616414883 wrapping com.mysql.cj.jdbc.ConnectionImpl@1a06602f]
+2026-06-15 21:03:08 INFO  [http-nio-8080-exec-4]
+                c.m.aspect.LoggingAspect.logAfter:23 - Exiting: findById with result: Optional[Account(id=ACC002, holderName=Bob, balance=1800.0000, status=ACTIVE, version=5, lastUpdated=2026-06-15T15:32:57.953895Z, password=$2a$10$AiYU16/.41e9yDDQZnmL0O/adCPU3FCh7lAtabY4DjlErtFPfF6QG)]
+2026-06-15 21:04:40 INFO  [SpringApplicationShutdownHook]
+                o.s.o.j.LocalContainerEntityManagerFactoryBean.destroy:650 - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-15 21:04:40 INFO  [SpringApplicationShutdownHook]
+                com.zaxxer.hikari.HikariDataSource.close:350 - HikariPool-1 - Shutdown initiated...
+2026-06-15 21:04:40 INFO  [SpringApplicationShutdownHook]
+                com.zaxxer.hikari.HikariDataSource.close:352 - HikariPool-1 - Shutdown completed.

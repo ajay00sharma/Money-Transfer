@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>SnowflakeConnectionManager.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">backend</a> &gt; <a href="index.source.html" class="el_package">com.moneytransfersystem.service.snowflake</a> &gt; <span class="el_source">SnowflakeConnectionManager.java</span></div><h1>SnowflakeConnectionManager.java</h1><pre class="source lang-java linenums">package com.moneytransfersystem.service.snowflake;
+
+import com.moneytransfersystem.config.SnowflakeProperties;
+import lombok.RequiredArgsConstructor;
+import lombok.extern.slf4j.Slf4j;
+import org.springframework.stereotype.Component;
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.ResultSet;
+import java.sql.SQLException;
+import java.sql.Statement;
+import java.util.Properties;
+
+/**
+ * Manages Snowflake Database Connections
+ * Handles connection establishment and resource management
+ */
+<span class="nc" id="L19">@Slf4j</span>
+@Component
+<span class="nc" id="L21">@RequiredArgsConstructor</span>
+public class SnowflakeConnectionManager {
+
+    private final SnowflakeProperties properties;
+
+    /**
+     * Gets a connection to Snowflake Data Warehouse
+     */
+    public Connection getConnection() throws SQLException {
+
+<span class="nc bnc" id="L31" title="All 2 branches missed.">        if (!properties.isEnabled()) {</span>
+<span class="nc" id="L32">            throw new RuntimeException(&quot;Snowflake is not enabled. Check application.yml&quot;);</span>
+        }
+
+<span class="nc" id="L35">        String url = buildConnectionUrl();</span>
+<span class="nc" id="L36">        log.info(&quot;Connecting to Snowflake warehouse: {}&quot;, properties.getWarehouse());</span>
+
+        // ✅ Correct way: Put Properties inside method
+<span class="nc" id="L39">        Properties props = new Properties();</span>
+<span class="nc" id="L40">        props.put(&quot;user&quot;, properties.getUser());</span>
+<span class="nc" id="L41">        props.put(&quot;password&quot;, properties.getPassword());</span>
+<span class="nc" id="L42">        props.put(&quot;db&quot;, properties.getDatabase());</span>
+<span class="nc" id="L43">        props.put(&quot;schema&quot;, properties.getSchema());</span>
+<span class="nc" id="L44">        props.put(&quot;warehouse&quot;, properties.getWarehouse());</span>
+<span class="nc" id="L45">        props.put(&quot;role&quot;, properties.getRole());</span>
+
+        // ✅ Fix Arrow error by disabling Arrow format
+<span class="nc" id="L48">        props.put(&quot;JDBC_QUERY_RESULT_FORMAT&quot;, &quot;JSON&quot;);</span>
+
+<span class="nc" id="L50">        return DriverManager.getConnection(url, props);</span>
+    }
+
+    /**
+     * Builds Snowflake JDBC URL
+     */
+    private String buildConnectionUrl() {
+<span class="nc" id="L57">        return String.format(</span>
+                &quot;jdbc:snowflake://%s.snowflakecomputing.com&quot;,
+<span class="nc" id="L59">                properties.getAccount()</span>
+        );
+    }
+
+    /**
+     * Tests connection to Snowflake
+     */
+    public boolean testConnection() {
+<span class="nc" id="L67">        try (Connection connection = getConnection()) {</span>
+
+<span class="nc" id="L69">            Statement stmt = connection.createStatement();</span>
+<span class="nc" id="L70">            ResultSet rs = stmt.executeQuery(&quot;SELECT 1&quot;);</span>
+
+<span class="nc" id="L72">            boolean connected = rs.next();</span>
+<span class="nc bnc" id="L73" title="All 2 branches missed.">            log.info(&quot;Snowflake connection test: {}&quot;, connected ? &quot;SUCCESS&quot; : &quot;FAILED&quot;);</span>
+
+<span class="nc" id="L75">            return connected;</span>
+
+<span class="nc" id="L77">        } catch (SQLException e) {</span>
+<span class="nc" id="L78">            log.error(&quot;Snowflake connection failed&quot;, e);</span>
+<span class="nc" id="L79">            return false;</span>
+        }
+    }
+
+    /**
+     * Closes connection safely
+     */
+    public void closeConnection(Connection connection) {
+<span class="nc bnc" id="L87" title="All 2 branches missed.">        if (connection != null) {</span>
+            try {
+<span class="nc" id="L89">                connection.close();</span>
+<span class="nc" id="L90">                log.debug(&quot;Connection closed&quot;);</span>
+<span class="nc" id="L91">            } catch (SQLException e) {</span>
+<span class="nc" id="L92">                log.error(&quot;Error closing connection&quot;, e);</span>
+<span class="nc" id="L93">            }</span>
+        }
+<span class="nc" id="L95">    }</span>
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.11.202310140853</span></div></body></html>

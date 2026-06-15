@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>TransferService.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">backend</a> &gt; <a href="index.source.html" class="el_package">com.moneytransfersystem.service</a> &gt; <span class="el_source">TransferService.java</span></div><h1>TransferService.java</h1><pre class="source lang-java linenums">package com.moneytransfersystem.service;
+
+import com.moneytransfersystem.domain.dtos.TransferRequest;
+import com.moneytransfersystem.domain.entities.Account;
+import com.moneytransfersystem.domain.entities.TransactionLog;
+import com.moneytransfersystem.domain.enums.TransactionStatus;
+import com.moneytransfersystem.domain.exceptions.AccountNotFoundException;
+import com.moneytransfersystem.domain.exceptions.DuplicateTranferException;
+import com.moneytransfersystem.repository.AccountRepository;
+import com.moneytransfersystem.repository.TransactionLogRepository;
+import org.springframework.stereotype.Service;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+import org.springframework.transaction.annotation.Transactional;
+import com.moneytransfersystem.constants.AppConstants;
+
+import java.time.Instant;
+import java.util.List;
+import java.util.Optional;
+import java.util.UUID;
+
+@Service
+public class TransferService {
+<span class="fc" id="L24">    private static final Logger logger = LoggerFactory.getLogger(TransferService.class);</span>
+
+    private final AccountRepository accountRepository;
+    private final TransactionLogRepository transactionLogRepository;
+
+<span class="fc" id="L29">    public TransferService(AccountRepository accountRepository, TransactionLogRepository transactionLogRepository) {</span>
+<span class="fc" id="L30">        this.accountRepository = accountRepository;</span>
+<span class="fc" id="L31">        this.transactionLogRepository = transactionLogRepository;</span>
+<span class="fc" id="L32">    }</span>
+
+    public List&lt;TransactionLog&gt; getTransactionHistory(String accountId) {
+<span class="fc" id="L35">        return transactionLogRepository.findByFromAccountIdOrToAccountIdOrderByCreatedOnDesc(accountId, accountId);</span>
+    }
+
+    @Transactional
+    public TransactionLog transfer(TransferRequest request) {
+<span class="fc" id="L40">        String transactionId = UUID.randomUUID().toString();</span>
+
+        try {
+<span class="fc" id="L43">            Optional&lt;TransactionLog&gt; existing =</span>
+<span class="fc" id="L44">                    transactionLogRepository.findByIdempotencyKey(request.getIdempotencyKey());</span>
+
+<span class="fc bfc" id="L46" title="All 2 branches covered.">            if (existing.isPresent()) {</span>
+<span class="fc" id="L47">                logger.error(</span>
+                        &quot;Transfer rejected | class={} | method=transfer | idempotencyKey={} | reason=DUPLICATE_TRANSACTION&quot;,
+<span class="fc" id="L49">                        this.getClass().getSimpleName(),</span>
+<span class="fc" id="L50">                        request.getIdempotencyKey()</span>
+                );
+<span class="fc" id="L52">                throw new DuplicateTranferException(AppConstants.DUPLICATE_TRANSACTION);</span>
+            }
+
+<span class="fc" id="L55">            validateTransfer(request);</span>
+
+<span class="fc" id="L57">            Account fromAccount = accountRepository.findById(request.getFromAccountId())</span>
+<span class="fc" id="L58">                    .orElseThrow(() -&gt; {</span>
+<span class="fc" id="L59">                        logger.error(</span>
+                                &quot;Transfer failed | class={} | method=transfer | txId={} | fromAccountId={} | reason=SENDER_NOT_FOUND&quot;,
+<span class="fc" id="L61">                                this.getClass().getSimpleName(),</span>
+                                transactionId,
+<span class="fc" id="L63">                                request.getFromAccountId()</span>
+                        );
+<span class="fc" id="L65">                        return new AccountNotFoundException(AppConstants.SENDER_ACCOUNT_NOT_FOUND);</span>
+                    });
+<span class="fc" id="L67">            Account toAccount = accountRepository.findById(request.getToAccountId())</span>
+<span class="fc" id="L68">                    .orElseThrow(() -&gt; {</span>
+<span class="fc" id="L69">                        logger.error(</span>
+                                &quot;Transfer failed | class={} | method=transfer | txId={} | toAccountId={} | reason=RECEIVER_NOT_FOUND&quot;,
+<span class="fc" id="L71">                                this.getClass().getSimpleName(),</span>
+                                transactionId,
+<span class="fc" id="L73">                                request.getToAccountId()</span>
+                        );
+<span class="fc" id="L75">                        return new AccountNotFoundException(AppConstants.RECEIVER_ACCOUNT_NOT_FOUND);</span>
+                    });
+
+<span class="fc" id="L78">            fromAccount.debit(request.getAmount());</span>
+<span class="fc" id="L79">            toAccount.credit(request.getAmount());</span>
+
+<span class="fc" id="L81">            accountRepository.save(fromAccount);</span>
+<span class="fc" id="L82">            accountRepository.save(toAccount);</span>
+
+<span class="fc" id="L84">            TransactionLog successLog = TransactionLog.builder()</span>
+<span class="fc" id="L85">                    .id(transactionId)</span>
+<span class="fc" id="L86">                    .fromAccountId(request.getFromAccountId())</span>
+<span class="fc" id="L87">                    .toAccountId(request.getToAccountId())</span>
+<span class="fc" id="L88">                    .amount(request.getAmount())</span>
+<span class="fc" id="L89">                    .status(TransactionStatus.SUCCESS)</span>
+<span class="fc" id="L90">                    .createdOn(Instant.now())</span>
+<span class="fc" id="L91">                    .idempotencyKey(request.getIdempotencyKey())</span>
+<span class="fc" id="L92">                    .remarks(request.getRemarks())</span>
+<span class="fc" id="L93">                    .build();</span>
+
+<span class="fc" id="L95">            transactionLogRepository.save(successLog);</span>
+
+<span class="fc" id="L97">            logger.info(</span>
+                    &quot;Transfer success | class={} | method=transfer | txId={} | fromAccountId={} | toAccountId={} | amount={}&quot;,
+<span class="fc" id="L99">                    this.getClass().getSimpleName(),</span>
+                    transactionId,
+<span class="fc" id="L101">                    request.getFromAccountId(),</span>
+<span class="fc" id="L102">                    request.getToAccountId(),</span>
+<span class="fc" id="L103">                    request.getAmount()</span>
+            );
+
+<span class="fc" id="L106">            return successLog;</span>
+
+<span class="fc" id="L108">        } catch (DuplicateTranferException e) {</span>
+            // For duplicate transactions, re-throw without saving (transaction already exists)
+<span class="fc" id="L110">            logger.warn(&quot;Duplicate transaction detected with idempotencyKey={}&quot;, request.getIdempotencyKey());</span>
+<span class="fc" id="L111">            throw e;</span>
+<span class="fc" id="L112">        } catch (IllegalArgumentException | AccountNotFoundException e) {</span>
+            // Validation or not-found errors should be propagated to callers/tests
+<span class="fc" id="L114">            logger.warn(&quot;Transfer validation/not-found error: {}&quot;, e.getMessage());</span>
+<span class="fc" id="L115">            throw e;</span>
+<span class="nc" id="L116">        } catch (Exception e) {</span>
+            // Log and save failed transaction with failure reason for unexpected errors
+<span class="nc bnc" id="L118" title="All 2 branches missed.">            String failureReason = e.getMessage() != null ? e.getMessage() : &quot;Unknown error occurred&quot;;</span>
+            
+<span class="nc" id="L120">            logger.error(</span>
+                    &quot;Transfer failed | class={} | method=transfer | txId={} | fromAccountId={} | toAccountId={} | reason={}&quot;,
+<span class="nc" id="L122">                    this.getClass().getSimpleName(),</span>
+                    transactionId,
+<span class="nc" id="L124">                    request.getFromAccountId(),</span>
+<span class="nc" id="L125">                    request.getToAccountId(),</span>
+                    failureReason
+            );
+
+            // Save failed transaction with remarks containing the error
+<span class="nc bnc" id="L130" title="All 4 branches missed.">            String remarks = request.getRemarks() != null &amp;&amp; !request.getRemarks().isEmpty() </span>
+<span class="nc" id="L131">                    ? request.getRemarks() + &quot; | Error: &quot; + failureReason</span>
+<span class="nc" id="L132">                    : &quot;Error: &quot; + failureReason;</span>
+
+<span class="nc" id="L134">            TransactionLog failedLog = TransactionLog.builder()</span>
+<span class="nc" id="L135">                    .id(transactionId)</span>
+<span class="nc" id="L136">                    .fromAccountId(request.getFromAccountId())</span>
+<span class="nc" id="L137">                    .toAccountId(request.getToAccountId())</span>
+<span class="nc" id="L138">                    .amount(request.getAmount())</span>
+<span class="nc" id="L139">                    .status(TransactionStatus.FAILED)</span>
+<span class="nc" id="L140">                    .failureReason(failureReason)</span>
+<span class="nc" id="L141">                    .createdOn(Instant.now())</span>
+<span class="nc" id="L142">                    .idempotencyKey(request.getIdempotencyKey())</span>
+<span class="nc" id="L143">                    .remarks(remarks)</span>
+<span class="nc" id="L144">                    .build();</span>
+
+<span class="nc" id="L146">            transactionLogRepository.save(failedLog);</span>
+
+            // Return the failed transaction (don't throw) so it's sent to frontend
+<span class="nc" id="L149">            return failedLog;</span>
+        }
+    }
+
+    private void validateTransfer(TransferRequest request) {
+<span class="fc bfc" id="L154" title="All 2 branches covered.">        if (request.getFromAccountId().equals(request.getToAccountId())) {</span>
+<span class="fc" id="L155">            logger.error(</span>
+                    &quot;Transfer validation failed | class={} | method=validateTransfer | accountId={} | reason=SAME_ACCOUNT&quot;,
+<span class="fc" id="L157">                    this.getClass().getSimpleName(),</span>
+<span class="fc" id="L158">                    request.getFromAccountId()</span>
+            );
+<span class="fc" id="L160">            throw new IllegalArgumentException(</span>
+                    AppConstants.SAME_ACCOUNT_TRANSFER
+            );
+        }
+<span class="fc" id="L164">    }</span>
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.11.202310140853</span></div></body></html>

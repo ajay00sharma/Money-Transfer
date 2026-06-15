@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>AccountController.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">backend</a> &gt; <a href="index.source.html" class="el_package">com.moneytransfersystem.controllers</a> &gt; <span class="el_source">AccountController.java</span></div><h1>AccountController.java</h1><pre class="source lang-java linenums">package com.moneytransfersystem.controllers;
+
+import com.moneytransfersystem.domain.entities.Account;
+import com.moneytransfersystem.service.AccountService;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.*;
+
+import java.math.BigDecimal;
+import java.util.Map;
+
+@RestController
+@RequestMapping(&quot;/api/accounts&quot;)
+public class AccountController {
+
+    private final AccountService accountService;
+
+<span class="fc" id="L17">    public AccountController(AccountService accountService) {</span>
+<span class="fc" id="L18">        this.accountService = accountService;</span>
+<span class="fc" id="L19">    }</span>
+
+    @GetMapping(&quot;/{id}&quot;)
+    public ResponseEntity&lt;Account&gt; getAccount(@PathVariable String id) {
+<span class="fc" id="L23">        return accountService.findById(id)</span>
+<span class="fc" id="L24">                .map(ResponseEntity::ok)</span>
+<span class="fc" id="L25">                .orElse(ResponseEntity.notFound().build());</span>
+    }
+
+    @PostMapping
+    public ResponseEntity&lt;Account&gt; createAccount(@RequestBody Map&lt;String, Object&gt; payload) {
+<span class="fc" id="L30">        String name = (String) payload.get(&quot;holderName&quot;);</span>
+<span class="fc" id="L31">        String rawPassword = (String) payload.get(&quot;password&quot;);</span>
+
+        BigDecimal initialBalance;
+<span class="fc" id="L34">        Object balanceObj = payload.get(&quot;balance&quot;);</span>
+
+<span class="fc bfc" id="L36" title="All 2 branches covered.">        if (balanceObj instanceof Integer integer) {</span>
+<span class="fc" id="L37">            initialBalance = BigDecimal.valueOf(integer);</span>
+<span class="pc bpc" id="L38" title="1 of 2 branches missed.">        } else if (balanceObj instanceof Double dbl) {</span>
+<span class="fc" id="L39">            initialBalance = BigDecimal.valueOf(dbl);</span>
+        } else {
+<span class="nc" id="L41">            initialBalance = new BigDecimal(balanceObj.toString());</span>
+        }
+
+<span class="fc" id="L44">        Account newAccount = accountService.createAccount(name, initialBalance, rawPassword);</span>
+<span class="fc" id="L45">        return ResponseEntity.ok(newAccount);</span>
+    }
+
+
+    @PostMapping(&quot;/login&quot;)
+    public ResponseEntity&lt;Map&lt;String, String&gt;&gt; login(@RequestBody Map&lt;String, String&gt; payload) {
+<span class="fc" id="L51">        String accountId = payload.get(&quot;accountId&quot;);</span>
+<span class="fc" id="L52">        String password = payload.get(&quot;password&quot;);</span>
+
+<span class="fc" id="L54">        boolean authenticated = accountService.authenticate(accountId, password);</span>
+
+<span class="fc bfc" id="L56" title="All 2 branches covered.">        if (authenticated) {</span>
+<span class="fc" id="L57">            return ResponseEntity.ok(Map.of(</span>
+                    &quot;message&quot;, &quot;Login successful&quot;,
+                    &quot;accountId&quot;, accountId
+            ));
+        } else {
+<span class="fc" id="L62">            return ResponseEntity.status(401).body(Map.of(</span>
+                    &quot;message&quot;, &quot;Invalid credentials&quot;
+            ));
+        }
+    }
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.11.202310140853</span></div></body></html>

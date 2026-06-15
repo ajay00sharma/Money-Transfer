@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>SnowflakeAnalyticsService.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">backend</a> &gt; <a href="index.source.html" class="el_package">com.moneytransfersystem.service.snowflake</a> &gt; <span class="el_source">SnowflakeAnalyticsService.java</span></div><h1>SnowflakeAnalyticsService.java</h1><pre class="source lang-java linenums">package com.moneytransfersystem.service.snowflake;
+
+import lombok.RequiredArgsConstructor;
+import lombok.extern.slf4j.Slf4j;
+import org.springframework.stereotype.Service;
+
+import java.sql.*;
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+
+/**
+ * Snowflake Analytics Service
+ * Executes analytics queries on the dimensional model
+ */
+<span class="nc" id="L17">@Slf4j</span>
+@Service
+<span class="nc" id="L19">@RequiredArgsConstructor</span>
+public class SnowflakeAnalyticsService {
+
+    private final SnowflakeConnectionManager connectionManager;
+
+    /**
+     * Query 1: Daily Transaction Volume
+     * Count and sum of transactions by date
+     */
+    public List&lt;Map&lt;String, Object&gt;&gt; getDailyTransactionVolume() {
+<span class="nc" id="L29">        String query = &quot;&quot;&quot;</span>
+                SELECT 
+                    dd.full_date AS transaction_date,
+                    dd.day_name,
+                    COUNT(ft.transaction_key) AS transaction_count,
+                    SUM(ft.amount) AS total_amount,
+                    AVG(ft.amount) AS avg_amount,
+                    COUNT(DISTINCT ft.account_from_key) AS unique_senders,
+                    COUNT(DISTINCT ft.account_to_key) AS unique_receivers
+                FROM FACT_TRANSACTIONS ft
+                LEFT JOIN DIM_DATE dd ON ft.date_key = dd.date_key
+                GROUP BY dd.full_date, dd.day_name, ft.date_key
+                ORDER BY dd.full_date DESC
+                LIMIT 30
+                &quot;&quot;&quot;;
+<span class="nc" id="L44">        return executeQuery(query);</span>
+    }
+
+    /**
+     * Query 2: Account Activity (Most Active Accounts)
+     * Identifies most active accounts by transaction volume
+     */
+    public List&lt;Map&lt;String, Object&gt;&gt; getAccountActivity() {
+<span class="nc" id="L52">        String query = &quot;&quot;&quot;</span>
+                SELECT 
+                    da_from.account_id,
+                    da_from.holder_name,
+                    da_from.account_type,
+                    COUNT(ft.transaction_key) AS total_transactions,
+                    SUM(ft.amount) AS total_amount_sent,
+                    AVG(ft.amount) AS avg_amount_sent,
+                    MIN(ft.amount) AS min_amount,
+                    MAX(ft.amount) AS max_amount,
+                    MAX(dd.full_date) AS most_recent_transaction
+                FROM FACT_TRANSACTIONS ft
+                LEFT JOIN DIM_ACCOUNT da_from ON ft.account_from_key = da_from.account_key
+                LEFT JOIN DIM_DATE dd ON ft.date_key = dd.date_key
+                GROUP BY da_from.account_id, da_from.holder_name, da_from.account_type
+                ORDER BY total_transactions DESC
+                LIMIT 20
+                &quot;&quot;&quot;;
+<span class="nc" id="L70">        return executeQuery(query);</span>
+    }
+
+    /**
+     * Query 3: Success Rate
+     * Percentage of successful transfers
+     */
+    public List&lt;Map&lt;String, Object&gt;&gt; getSuccessRate() {
+<span class="nc" id="L78">        String query = &quot;&quot;&quot;</span>
+                SELECT 
+                    ft.status,
+                    COUNT(ft.transaction_key) AS transaction_count,
+                    SUM(ft.amount) AS total_amount,
+                    ROUND(
+                        100.0 * COUNT(ft.transaction_key) / SUM(COUNT(ft.transaction_key)) OVER(), 
+                        2
+                    ) AS success_percentage
+                FROM FACT_TRANSACTIONS ft
+                GROUP BY ft.status
+                ORDER BY transaction_count DESC
+                &quot;&quot;&quot;;
+<span class="nc" id="L91">        return executeQuery(query);</span>
+    }
+
+    /**
+     * Query 4: Peak Hours (Busiest Transaction Times)
+     * Identifies peak transaction periods
+     */
+    public List&lt;Map&lt;String, Object&gt;&gt; getPeakHours() {
+<span class="nc" id="L99">        String query = &quot;&quot;&quot;</span>
+                SELECT 
+                    dd.full_date AS transaction_date,
+                    COUNT(ft.transaction_key) AS transaction_count,
+                    SUM(ft.amount) AS total_amount,
+                    AVG(ft.amount) AS avg_amount,
+                    CASE 
+                        WHEN COUNT(ft.transaction_key) &gt; 100 THEN 'PEAK HOUR'
+                        WHEN COUNT(ft.transaction_key) &gt; 50 THEN 'HIGH ACTIVITY'
+                        ELSE 'NORMAL'
+                    END AS activity_level
+                FROM FACT_TRANSACTIONS ft
+                LEFT JOIN DIM_DATE dd ON ft.date_key = dd.date_key
+                GROUP BY dd.full_date
+                ORDER BY transaction_count DESC
+                LIMIT 20
+                &quot;&quot;&quot;;
+<span class="nc" id="L116">        return executeQuery(query);</span>
+    }
+
+    /**
+     * Query 5: Average Transfer Amount
+     * Analyzes transfer amounts and statistics
+     */
+    public List&lt;Map&lt;String, Object&gt;&gt; getAverageTransferAmount() {
+<span class="nc" id="L124">        String query = &quot;&quot;&quot;</span>
+                SELECT 
+                    ft.transaction_type,
+                    ft.currency,
+                    COUNT(ft.transaction_key) AS transaction_count,
+                    ROUND(AVG(ft.amount), 2) AS avg_amount,
+                    ROUND(MEDIAN(ft.amount), 2) AS median_amount,
+                    MIN(ft.amount) AS min_amount,
+                    MAX(ft.amount) AS max_amount,
+                    ROUND(STDDEV(ft.amount), 2) AS std_dev_amount,
+                    SUM(ft.amount) AS total_amount
+                FROM FACT_TRANSACTIONS ft
+                GROUP BY ft.transaction_type, ft.currency
+                ORDER BY total_amount DESC
+                &quot;&quot;&quot;;
+<span class="nc" id="L139">        return executeQuery(query);</span>
+    }
+
+    /**
+     * Get table record counts
+     */
+    public Map&lt;String, Long&gt; getDataWarehouseStats() {
+<span class="nc" id="L146">        Map&lt;String, Long&gt; stats = new HashMap&lt;&gt;();</span>
+<span class="nc" id="L147">        Connection connection = null;</span>
+
+        try {
+<span class="nc" id="L150">            connection = connectionManager.getConnection();</span>
+<span class="nc" id="L151">            String query = &quot;&quot;&quot;</span>
+                    SELECT 'DIM_ACCOUNT' AS table_name, COUNT(*) AS record_count FROM DIM_ACCOUNT
+                    UNION ALL
+                    SELECT 'DIM_DATE', COUNT(*) FROM DIM_DATE
+                    UNION ALL
+                    SELECT 'FACT_TRANSACTIONS', COUNT(*) FROM FACT_TRANSACTIONS
+                    &quot;&quot;&quot;;
+
+<span class="nc" id="L159">            Statement stmt = connection.createStatement();</span>
+<span class="nc" id="L160">            ResultSet rs = stmt.executeQuery(query);</span>
+
+<span class="nc bnc" id="L162" title="All 2 branches missed.">            while (rs.next()) {</span>
+<span class="nc" id="L163">                stats.put(rs.getString(&quot;table_name&quot;), rs.getLong(&quot;record_count&quot;));</span>
+            }
+
+<span class="nc" id="L166">            log.info(&quot;Retrieved data warehouse statistics&quot;);</span>
+
+<span class="nc" id="L168">        } catch (SQLException e) {</span>
+<span class="nc" id="L169">            log.error(&quot;Error retrieving warehouse stats&quot;, e);</span>
+        } finally {
+<span class="nc" id="L171">            connectionManager.closeConnection(connection);</span>
+        }
+
+<span class="nc" id="L174">        return stats;</span>
+    }
+
+    /**
+     * Execute a generic query and return results as list of maps
+     */
+    private List&lt;Map&lt;String, Object&gt;&gt; executeQuery(String query) {
+<span class="nc" id="L181">        List&lt;Map&lt;String, Object&gt;&gt; results = new ArrayList&lt;&gt;();</span>
+<span class="nc" id="L182">        Connection connection = null;</span>
+
+        try {
+<span class="nc" id="L185">            connection = connectionManager.getConnection();</span>
+<span class="nc" id="L186">            Statement stmt = connection.createStatement();</span>
+<span class="nc" id="L187">            ResultSet rs = stmt.executeQuery(query);</span>
+
+<span class="nc" id="L189">            ResultSetMetaData metadata = rs.getMetaData();</span>
+<span class="nc" id="L190">            int columnCount = metadata.getColumnCount();</span>
+
+<span class="nc bnc" id="L192" title="All 2 branches missed.">            while (rs.next()) {</span>
+<span class="nc" id="L193">                Map&lt;String, Object&gt; row = new HashMap&lt;&gt;();</span>
+<span class="nc bnc" id="L194" title="All 2 branches missed.">                for (int i = 1; i &lt;= columnCount; i++) {</span>
+<span class="nc" id="L195">                    row.put(metadata.getColumnName(i), rs.getObject(i));</span>
+                }
+<span class="nc" id="L197">                results.add(row);</span>
+<span class="nc" id="L198">            }</span>
+
+<span class="nc" id="L200">            log.info(&quot;Query executed successfully, returned {} rows&quot;, results.size());</span>
+
+<span class="nc" id="L202">        } catch (SQLException e) {</span>
+<span class="nc" id="L203">            log.error(&quot;Error executing analytics query&quot;, e);</span>
+        } finally {
+<span class="nc" id="L205">            connectionManager.closeConnection(connection);</span>
+        }
+
+<span class="nc" id="L208">        return results;</span>
+    }
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.11.202310140853</span></div></body></html>
