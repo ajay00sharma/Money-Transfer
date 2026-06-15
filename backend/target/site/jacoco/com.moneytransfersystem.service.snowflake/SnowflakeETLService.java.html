@@ -1,0 +1,462 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>SnowflakeETLService.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">backend</a> &gt; <a href="index.source.html" class="el_package">com.moneytransfersystem.service.snowflake</a> &gt; <span class="el_source">SnowflakeETLService.java</span></div><h1>SnowflakeETLService.java</h1><pre class="source lang-java linenums">package com.moneytransfersystem.service.snowflake;
+
+import lombok.RequiredArgsConstructor;
+import lombok.extern.slf4j.Slf4j;
+import org.springframework.jdbc.core.JdbcTemplate;
+import org.springframework.stereotype.Service;
+
+import java.sql.Connection;
+import java.sql.Statement;
+import java.sql.ResultSet;
+import java.sql.PreparedStatement;
+import java.time.LocalDate;
+import java.time.LocalDateTime;
+import java.time.format.DateTimeFormatter;
+import java.util.Map;
+import java.util.HashMap;
+import java.util.List;
+
+<span class="nc" id="L19">@Slf4j</span>
+@Service
+<span class="nc" id="L21">@RequiredArgsConstructor</span>
+public class SnowflakeETLService {
+
+    private final SnowflakeConnectionManager connectionManager;
+    private final JdbcTemplate jdbcTemplate;
+
+    public void initializeSchema() {
+
+<span class="nc" id="L29">        log.info(&quot;🚀 Starting Snowflake Schema Initialization...&quot;);</span>
+
+<span class="nc" id="L31">        try (Connection conn = connectionManager.getConnection();</span>
+<span class="nc" id="L32">             Statement stmt = conn.createStatement()) {</span>
+
+            // ℹ️ Database and Schema must be pre-created by ACCOUNTADMIN
+            // Using existing MONEY_TRANSFER_DW.ANALYTICS schema
+            
+            // ✅ Step 1: Set context to existing database and schema
+<span class="nc" id="L38">            log.info(&quot;Setting context to MONEY_TRANSFER_DW.ANALYTICS...&quot;);</span>
+
+<span class="nc" id="L40">            stmt.execute(&quot;USE DATABASE MONEY_TRANSFER_DW&quot;);</span>
+<span class="nc" id="L41">            stmt.execute(&quot;USE SCHEMA ANALYTICS&quot;);</span>
+
+<span class="nc" id="L43">            log.info(&quot;✅ Using MONEY_TRANSFER_DW.ANALYTICS&quot;);</span>
+
+            // ✅ Step 2: Create DIM_ACCOUNT table
+<span class="nc" id="L46">            log.info(&quot;Creating DIM_ACCOUNT...&quot;);</span>
+
+<span class="nc" id="L48">            stmt.execute(&quot;&quot;&quot;</span>
+                CREATE TABLE IF NOT EXISTS DIM_ACCOUNT (
+                    ACCOUNT_KEY NUMBER AUTOINCREMENT PRIMARY KEY,
+                    ACCOUNT_ID STRING NOT NULL UNIQUE,
+                    HOLDER_NAME VARCHAR(255) NOT NULL,
+                    ACCOUNT_NUMBER VARCHAR(50),
+                    ACCOUNT_TYPE VARCHAR(50),
+                    STATUS VARCHAR(50) NOT NULL,
+                    BALANCE NUMBER(19,4),
+                    CREATED_DATE DATE,
+                    EFFECTIVE_DATE DATE,
+                    END_DATE DATE,
+                    IS_CURRENT BOOLEAN DEFAULT TRUE,
+                    LOAD_DATE TIMESTAMP_NTZ DEFAULT CURRENT_TIMESTAMP()
+                )
+            &quot;&quot;&quot;);
+
+            // ✅ Step 3: Create DIM_DATE table
+<span class="nc" id="L66">            log.info(&quot;Creating DIM_DATE...&quot;);</span>
+
+<span class="nc" id="L68">            stmt.execute(&quot;&quot;&quot;</span>
+                CREATE TABLE IF NOT EXISTS DIM_DATE (
+                    DATE_KEY NUMBER PRIMARY KEY,
+                    FULL_DATE DATE NOT NULL UNIQUE,
+                    DAY NUMBER NOT NULL,
+                    MONTH NUMBER NOT NULL,
+                    YEAR NUMBER NOT NULL,
+                    QUARTER NUMBER NOT NULL,
+                    DAY_NAME VARCHAR(20) NOT NULL,
+                    MONTH_NAME VARCHAR(20) NOT NULL,
+                    IS_WEEKEND BOOLEAN NOT NULL,
+                    IS_HOLIDAY BOOLEAN DEFAULT FALSE,
+                    WEEK_NUMBER NUMBER NOT NULL,
+                    FISCAL_YEAR NUMBER
+                )
+            &quot;&quot;&quot;);
+
+            // ✅ Step 4: Create FACT_TRANSACTIONS table
+<span class="nc" id="L86">            log.info(&quot;Creating FACT_TRANSACTIONS...&quot;);</span>
+
+<span class="nc" id="L88">            stmt.execute(&quot;&quot;&quot;</span>
+                CREATE TABLE IF NOT EXISTS FACT_TRANSACTIONS (
+                    TRANSACTION_KEY NUMBER AUTOINCREMENT PRIMARY KEY,
+                    TRANSACTION_ID VARCHAR(64) NOT NULL UNIQUE,
+                    ACCOUNT_FROM_KEY NUMBER,
+                    ACCOUNT_TO_KEY NUMBER,
+                    DATE_KEY NUMBER NOT NULL,
+                    AMOUNT NUMBER(19,4),
+                    CURRENCY VARCHAR(3) NOT NULL,
+                    STATUS VARCHAR(50),
+                    TRANSACTION_TYPE VARCHAR(50) NOT NULL,
+                    DESCRIPTION VARCHAR(500),
+                    REFERENCE_NUMBER VARCHAR(100),
+                    CREATED_ON TIMESTAMP_NTZ(6),
+                    FAILURE_REASON VARCHAR(255),
+                    IDEMPOTENCY_KEY VARCHAR(255) NOT NULL UNIQUE,
+                    REMARKS VARCHAR(255),
+                    LOAD_DATE TIMESTAMP_NTZ(9) DEFAULT CURRENT_TIMESTAMP()
+                )
+            &quot;&quot;&quot;);
+
+<span class="nc" id="L109">            log.info(&quot;🎉 Snowflake Schema Initialized Successfully!&quot;);</span>
+
+<span class="nc" id="L111">        } catch (Exception e) {</span>
+
+<span class="nc" id="L113">            log.error(&quot;❌ Snowflake Init Failed!&quot;, e);</span>
+
+            // Throw real error back to controller
+<span class="nc" id="L116">            throw new RuntimeException(&quot;Snowflake Schema Init Error: &quot; + e.getMessage());</span>
+<span class="nc" id="L117">        }</span>
+<span class="nc" id="L118">    }</span>
+
+    /**
+     * Load all data from MySQL to Snowflake
+     * Populates dimension tables and fact table with actual application data
+     */
+    public void loadDataToSnowflake() {
+<span class="nc" id="L125">        log.info(&quot;📊 Starting ETL Pipeline - Loading Data to Snowflake...&quot;);</span>
+
+        try {
+            // Step 1: Load date dimension (730 days)
+<span class="nc" id="L129">            loadDateDimension();</span>
+
+            // Step 2: Load account dimension from MySQL
+<span class="nc" id="L132">            loadAccountDimension();</span>
+
+            // Step 3: Load transaction facts from MySQL
+<span class="nc" id="L135">            loadTransactionFacts();</span>
+
+<span class="nc" id="L137">            log.info(&quot;✅ ETL Pipeline Completed Successfully!&quot;);</span>
+
+<span class="nc" id="L139">        } catch (Exception e) {</span>
+<span class="nc" id="L140">            log.error(&quot;❌ ETL Pipeline Failed!&quot;, e);</span>
+<span class="nc" id="L141">            throw new RuntimeException(&quot;ETL Pipeline Error: &quot; + e.getMessage());</span>
+<span class="nc" id="L142">        }</span>
+<span class="nc" id="L143">    }</span>
+
+    /**
+     * Populate DIM_DATE table with 730 days of data
+     */
+    private void loadDateDimension() {
+<span class="nc" id="L149">        log.info(&quot;📅 Loading Date Dimension (730 days)...&quot;);</span>
+
+<span class="nc" id="L151">        try (Connection conn = connectionManager.getConnection();</span>
+<span class="nc" id="L152">             Statement stmt = conn.createStatement()) {</span>
+
+            // Insert 730 days of date dimension data (populate all NOT NULL fields)
+<span class="nc" id="L155">            String dateInsertSql = &quot;&quot;&quot;</span>
+                INSERT INTO DIM_DATE (DATE_KEY, FULL_DATE, DAY, MONTH, YEAR, QUARTER, DAY_NAME, MONTH_NAME, IS_WEEKEND, WEEK_NUMBER, FISCAL_YEAR)
+                WITH RECURSIVE date_range AS (
+                    SELECT CURRENT_DATE - INTERVAL '730 days' as date_val
+                    UNION ALL
+Recommended — change code to use CREATED_ON (keeps DB as-is):
+                    FROM date_range
+                    WHERE date_val &lt; CURRENT_DATE
+                )
+                SELECT
+                    TO_NUMBER(TO_CHAR(date_val, 'YYYYMMDD')) as DATE_KEY,
+                    date_val as FULL_DATE,
+                    DAY(date_val) as DAY,
+                    MONTH(date_val) as MONTH,
+                    YEAR(date_val) as YEAR,
+                    QUARTER(date_val) as QUARTER,
+                    TO_CHAR(date_val, 'DDDD') as DAY_NAME,
+                    TO_CHAR(date_val, 'MMMM') as MONTH_NAME,
+                    CASE WHEN DAYOFWEEKISO(date_val) IN (6,7) THEN TRUE ELSE FALSE END as IS_WEEKEND,
+                    WEEK(date_val) as WEEK_NUMBER,
+                    CASE WHEN MONTH(date_val) &gt;= 4 THEN YEAR(date_val) ELSE YEAR(date_val) - 1 END as FISCAL_YEAR
+                FROM date_range
+                WHERE NOT EXISTS (
+                    SELECT 1 FROM DIM_DATE 
+                    WHERE FULL_DATE = date_val
+                )
+                &quot;&quot;&quot;;
+
+<span class="nc" id="L183">            stmt.execute(dateInsertSql);</span>
+
+            // Verify there are no NULLs in required columns that could cause future DML failures
+<span class="nc" id="L186">            try (ResultSet verify = stmt.executeQuery(</span>
+                    &quot;SELECT COUNT(*) FROM DIM_DATE WHERE DAY IS NULL OR MONTH IS NULL OR DAY_NAME IS NULL OR WEEK_NUMBER IS NULL&quot;)) {
+<span class="nc bnc" id="L188" title="All 4 branches missed.">                if (verify.next() &amp;&amp; verify.getInt(1) &gt; 0) {</span>
+<span class="nc" id="L189">                    log.error(&quot;❌ DIM_DATE contains NULLs in required columns (day/month/day_name/week_number) — count={}&quot;, verify.getInt(1));</span>
+<span class="nc" id="L190">                    throw new RuntimeException(&quot;DIM_DATE verification failed: required columns contain NULLs&quot;);</span>
+                }
+            }
+
+<span class="nc" id="L194">            log.info(&quot;✅ Date Dimension Loaded and Verified&quot;);</span>
+
+<span class="nc" id="L196">        } catch (Exception e) {</span>
+<span class="nc" id="L197">            log.error(&quot;⚠️ Error loading date dimension (if empty, that's okay on first run)&quot;, e);</span>
+<span class="nc" id="L198">        }</span>
+<span class="nc" id="L199">    }</span>
+
+    /**
+     * Load accounts from MySQL accounts table to Snowflake DIM_ACCOUNT
+     */
+    private void loadAccountDimension() {
+<span class="nc" id="L205">        log.info(&quot;👥 Loading Account Dimension from MySQL...&quot;);</span>
+
+        try {
+            // Fetch from MySQL
+<span class="nc" id="L209">            String mysqlQuery = &quot;SELECT account_id, holder_name, status, balance FROM accounts&quot;;</span>
+            
+<span class="nc" id="L211">            var accounts = jdbcTemplate.query(mysqlQuery, (rs, rowNum) -&gt; {</span>
+<span class="nc" id="L212">                Map&lt;String, Object&gt; map = new HashMap&lt;&gt;();</span>
+<span class="nc" id="L213">                map.put(&quot;account_id&quot;, rs.getString(&quot;account_id&quot;));</span>
+<span class="nc" id="L214">                map.put(&quot;holder_name&quot;, rs.getString(&quot;holder_name&quot;));</span>
+<span class="nc" id="L215">                map.put(&quot;status&quot;, rs.getString(&quot;status&quot;));</span>
+<span class="nc" id="L216">                map.put(&quot;balance&quot;, rs.getDouble(&quot;balance&quot;));</span>
+<span class="nc" id="L217">                return map;</span>
+            });
+
+<span class="nc bnc" id="L220" title="All 2 branches missed.">            if (accounts.isEmpty()) {</span>
+<span class="nc" id="L221">                log.warn(&quot;ℹ️ No accounts found in MySQL&quot;);</span>
+<span class="nc" id="L222">                return;</span>
+            }
+
+<span class="nc" id="L225">            log.info(&quot;Found {} accounts in MySQL&quot;, accounts.size());</span>
+
+            // Upsert into Snowflake using MERGE (update if exists, insert if not)
+<span class="nc" id="L228">            try (Connection conn = connectionManager.getConnection()) {</span>
+<span class="nc" id="L229">                String mergeSql = &quot;&quot;&quot;</span>
+                    MERGE INTO DIM_ACCOUNT d
+                    USING (SELECT ? AS ACCOUNT_ID, ? AS HOLDER_NAME, ? AS STATUS, ? AS BALANCE) s
+                    ON d.ACCOUNT_ID = s.ACCOUNT_ID
+                    WHEN MATCHED THEN
+                      UPDATE SET HOLDER_NAME = s.HOLDER_NAME, STATUS = s.STATUS, BALANCE = s.BALANCE, LAST_UPDATED = CURRENT_TIMESTAMP()
+                    WHEN NOT MATCHED THEN
+                      INSERT (ACCOUNT_ID, HOLDER_NAME, STATUS, BALANCE, LAST_UPDATED)
+                      VALUES (s.ACCOUNT_ID, s.HOLDER_NAME, s.STATUS, s.BALANCE, CURRENT_TIMESTAMP())
+                    &quot;&quot;&quot;;
+
+<span class="nc" id="L240">                try (PreparedStatement pstmt = conn.prepareStatement(mergeSql)) {</span>
+<span class="nc" id="L241">                    int count = 0;</span>
+<span class="nc bnc" id="L242" title="All 2 branches missed.">                    for (Map&lt;String, Object&gt; account : accounts) {</span>
+<span class="nc" id="L243">                        pstmt.setString(1, (String) account.get(&quot;account_id&quot;));</span>
+<span class="nc" id="L244">                        pstmt.setString(2, (String) account.get(&quot;holder_name&quot;));</span>
+<span class="nc" id="L245">                        pstmt.setString(3, (String) account.get(&quot;status&quot;));</span>
+<span class="nc" id="L246">                        pstmt.setDouble(4, ((Number) account.get(&quot;balance&quot;)).doubleValue());</span>
+<span class="nc" id="L247">                        pstmt.addBatch();</span>
+<span class="nc" id="L248">                        count++;</span>
+<span class="nc bnc" id="L249" title="All 2 branches missed.">                        if (count % 100 == 0) {</span>
+<span class="nc" id="L250">                            pstmt.executeBatch();</span>
+                        }
+<span class="nc" id="L252">                    }</span>
+<span class="nc" id="L253">                    pstmt.executeBatch();</span>
+<span class="nc" id="L254">                    log.info(&quot;✅ Upserted {} accounts to Snowflake&quot;, accounts.size());</span>
+                }
+            }
+
+<span class="nc" id="L258">        } catch (Exception e) {</span>
+<span class="nc" id="L259">            log.error(&quot;⚠️ Error loading account dimension: {}&quot;, e.getMessage());</span>
+<span class="nc" id="L260">        }</span>
+<span class="nc" id="L261">    }</span>
+
+    /**
+     * Load transactions from MySQL to Snowflake FACT_TRANSACTIONS
+     */
+    private void loadTransactionFacts() {
+<span class="nc" id="L267">        log.info(&quot;💳 Loading Transaction Facts from MySQL...&quot;);</span>
+
+        try {
+            // Fetch transactions from MySQL
+<span class="nc" id="L271">            String mysqlQuery = &quot;&quot;&quot;</span>
+                SELECT 
+                    t.transaction_id,
+                    t.from_account_id,
+                    t.to_account_id,
+                    DATE(t.created_on) as transaction_date,
+                    t.amount,
+                    t.status,
+                    'TRANSFER' as transaction_type,
+                    'USD' as currency,
+                    t.created_on as created_on,
+                    t.idempotency_key,
+                    t.failure_reason,
+                    t.remarks
+                FROM transaction_logs t
+                &quot;&quot;&quot;;
+            
+<span class="nc" id="L288">            var transactions = jdbcTemplate.query(mysqlQuery, (rs, rowNum) -&gt; {</span>
+<span class="nc" id="L289">                Map&lt;String, Object&gt; map = new HashMap&lt;&gt;();</span>
+<span class="nc" id="L290">                map.put(&quot;transaction_id&quot;, rs.getString(&quot;transaction_id&quot;));</span>
+<span class="nc" id="L291">                map.put(&quot;from_account_id&quot;, rs.getString(&quot;from_account_id&quot;));</span>
+<span class="nc" id="L292">                map.put(&quot;to_account_id&quot;, rs.getString(&quot;to_account_id&quot;));</span>
+<span class="nc" id="L293">                map.put(&quot;transaction_date&quot;, rs.getDate(&quot;transaction_date&quot;));</span>
+<span class="nc" id="L294">                map.put(&quot;amount&quot;, rs.getDouble(&quot;amount&quot;));</span>
+<span class="nc" id="L295">                map.put(&quot;status&quot;, rs.getString(&quot;status&quot;));</span>
+<span class="nc" id="L296">                map.put(&quot;transaction_type&quot;, rs.getString(&quot;transaction_type&quot;));</span>
+<span class="nc" id="L297">                map.put(&quot;currency&quot;, rs.getString(&quot;currency&quot;));</span>
+<span class="nc" id="L298">                map.put(&quot;created_on&quot;, rs.getTimestamp(&quot;created_on&quot;));</span>
+<span class="nc" id="L299">                map.put(&quot;idempotency_key&quot;, rs.getString(&quot;idempotency_key&quot;));</span>
+<span class="nc" id="L300">                map.put(&quot;failure_reason&quot;, rs.getString(&quot;failure_reason&quot;));</span>
+<span class="nc" id="L301">                map.put(&quot;remarks&quot;, rs.getString(&quot;remarks&quot;));</span>
+<span class="nc" id="L302">                return map;</span>
+            });
+
+<span class="nc bnc" id="L305" title="All 2 branches missed.">            if (transactions.isEmpty()) {</span>
+<span class="nc" id="L306">                log.warn(&quot;ℹ️ No transactions found in MySQL&quot;);</span>
+<span class="nc" id="L307">                return;</span>
+            }
+
+            // Convert to List&lt;TransactionData&gt;
+<span class="nc" id="L311">            List&lt;TransactionData&gt; txnDataList = new java.util.ArrayList&lt;&gt;();</span>
+<span class="nc bnc" id="L312" title="All 2 branches missed.">            for (Map&lt;String, Object&gt; txn : transactions) {</span>
+<span class="nc" id="L313">                txnDataList.add(new TransactionData(</span>
+<span class="nc" id="L314">                        (String) txn.get(&quot;transaction_id&quot;),</span>
+<span class="nc" id="L315">                        (String) txn.get(&quot;from_account_id&quot;),</span>
+<span class="nc" id="L316">                        (String) txn.get(&quot;to_account_id&quot;),</span>
+<span class="nc" id="L317">                        (java.sql.Date) txn.get(&quot;transaction_date&quot;),</span>
+<span class="nc" id="L318">                        ((Number) txn.get(&quot;amount&quot;)).doubleValue(),</span>
+<span class="nc" id="L319">                        (String) txn.get(&quot;status&quot;),</span>
+<span class="nc" id="L320">                        (String) txn.get(&quot;transaction_type&quot;),</span>
+<span class="nc" id="L321">                        (String) txn.get(&quot;currency&quot;),</span>
+<span class="nc" id="L322">                        (java.sql.Timestamp) txn.get(&quot;created_on&quot;),</span>
+<span class="nc" id="L323">                        (String) txn.get(&quot;idempotency_key&quot;),</span>
+<span class="nc" id="L324">                        (String) txn.get(&quot;failure_reason&quot;),</span>
+<span class="nc" id="L325">                        (String) txn.get(&quot;remarks&quot;)</span>
+                ));
+<span class="nc" id="L327">            }</span>
+            // Load to Snowflake
+<span class="nc" id="L329">            try (Connection conn = connectionManager.getConnection()) {</span>
+<span class="nc" id="L330">                insertTransactionsToSnowflake(conn, txnDataList);</span>
+<span class="nc" id="L331">                log.info(&quot;✅ Loaded {} transactions to Snowflake&quot;, txnDataList.size());</span>
+            }
+
+<span class="nc" id="L334">        } catch (Exception e) {</span>
+<span class="nc" id="L335">            log.error(&quot;⚠️ Error loading transaction facts&quot;, e);</span>
+<span class="nc" id="L336">        }</span>
+<span class="nc" id="L337">    }</span>
+
+    /**
+     * Insert transactions to Snowflake with account key and date key lookups
+     */
+    private void insertTransactionsToSnowflake(Connection conn, java.util.List&lt;TransactionData&gt; transactions) 
+            throws Exception {
+        // Use MERGE to insert new transactions and update existing ones by transaction_id
+<span class="nc" id="L345">        String mergeSql = &quot;&quot;&quot;</span>
+            MERGE INTO FACT_TRANSACTIONS t
+            USING (SELECT ? AS TRANSACTION_ID, ? AS ACCOUNT_FROM_KEY, ? AS ACCOUNT_TO_KEY, ? AS DATE_KEY,
+                          ? AS AMOUNT, ? AS STATUS, ? AS TRANSACTION_TYPE, ? AS CURRENCY, ? AS CREATED_ON, ? AS IDEMPOTENCY_KEY, ? AS FAILURE_REASON, ? AS REMARKS) s
+            ON t.TRANSACTION_ID = s.TRANSACTION_ID
+            WHEN MATCHED THEN
+              UPDATE SET ACCOUNT_FROM_KEY = s.ACCOUNT_FROM_KEY, ACCOUNT_TO_KEY = s.ACCOUNT_TO_KEY, DATE_KEY = s.DATE_KEY,
+                         AMOUNT = s.AMOUNT, STATUS = s.STATUS, TRANSACTION_TYPE = s.TRANSACTION_TYPE, CURRENCY = s.CURRENCY,
+                         CREATED_ON = s.CREATED_ON, FAILURE_REASON = s.FAILURE_REASON, REMARKS = s.REMARKS
+            WHEN NOT MATCHED THEN
+              INSERT (TRANSACTION_ID, ACCOUNT_FROM_KEY, ACCOUNT_TO_KEY, DATE_KEY, AMOUNT, STATUS, TRANSACTION_TYPE, CURRENCY, CREATED_ON, IDEMPOTENCY_KEY, FAILURE_REASON, REMARKS)
+              VALUES (s.TRANSACTION_ID, s.ACCOUNT_FROM_KEY, s.ACCOUNT_TO_KEY, s.DATE_KEY, s.AMOUNT, s.STATUS, s.TRANSACTION_TYPE, s.CURRENCY, s.CREATED_ON, s.IDEMPOTENCY_KEY, s.FAILURE_REASON, s.REMARKS)
+            &quot;&quot;&quot;;
+
+<span class="nc" id="L359">        try (PreparedStatement pstmt = conn.prepareStatement(mergeSql)) {</span>
+<span class="nc" id="L360">            int batch = 0;</span>
+<span class="nc bnc" id="L361" title="All 2 branches missed.">            for (TransactionData txn : transactions) {</span>
+<span class="nc" id="L362">                int fromKey = getAccountKey(conn, txn.accountFrom);</span>
+<span class="nc" id="L363">                int toKey = getAccountKey(conn, txn.accountTo);</span>
+<span class="nc" id="L364">                int dateKey = getDateKey(conn, txn.transactionDate);</span>
+
+<span class="nc bnc" id="L366" title="All 8 branches missed.">                if (fromKey &gt; 0 &amp;&amp; toKey &gt; 0 &amp;&amp; dateKey &gt; 0 &amp;&amp; txn.idempotencyKey != null) {</span>
+<span class="nc" id="L367">                    pstmt.setString(1, txn.transactionId);</span>
+<span class="nc" id="L368">                    pstmt.setInt(2, fromKey);</span>
+<span class="nc" id="L369">                    pstmt.setInt(3, toKey);</span>
+<span class="nc" id="L370">                    pstmt.setInt(4, dateKey);</span>
+<span class="nc" id="L371">                    pstmt.setDouble(5, txn.amount);</span>
+<span class="nc" id="L372">                    pstmt.setString(6, txn.status);</span>
+<span class="nc" id="L373">                    pstmt.setString(7, txn.transactionType);</span>
+<span class="nc" id="L374">                    pstmt.setString(8, txn.currency);</span>
+<span class="nc bnc" id="L375" title="All 2 branches missed.">                    if (txn.transactionTime != null) pstmt.setTimestamp(9, txn.transactionTime);</span>
+<span class="nc" id="L376">                    else pstmt.setNull(9, java.sql.Types.TIMESTAMP);</span>
+<span class="nc" id="L377">                    pstmt.setString(10, txn.idempotencyKey);</span>
+<span class="nc" id="L378">                    pstmt.setString(11, txn.failureReason);</span>
+<span class="nc" id="L379">                    pstmt.setString(12, txn.remarks);</span>
+<span class="nc" id="L380">                    pstmt.addBatch();</span>
+<span class="nc" id="L381">                    batch++;</span>
+<span class="nc bnc" id="L382" title="All 2 branches missed.">                    if (batch % 100 == 0) pstmt.executeBatch();</span>
+                } else {
+<span class="nc" id="L384">                    log.warn(&quot;Skipping transaction (missing keys) txnId={} fromKey={} toKey={} dateKey={} idempotency={}&quot;,</span>
+<span class="nc" id="L385">                             txn.transactionId, txn.accountFrom, txn.accountTo, dateKey, txn.idempotencyKey);</span>
+                }
+<span class="nc" id="L387">            }</span>
+<span class="nc" id="L388">            pstmt.executeBatch();</span>
+<span class="nc" id="L389">            log.info(&quot;✅ Merged {} transaction records&quot;, transactions.size());</span>
+        }
+<span class="nc" id="L391">    }</span>
+
+    /**
+     * Get account key from account ID
+     */
+    private int getAccountKey(Connection conn, String accountId) throws Exception {
+<span class="nc" id="L397">        String sql = &quot;SELECT ACCOUNT_KEY FROM DIM_ACCOUNT WHERE ACCOUNT_ID = ?&quot;;</span>
+<span class="nc" id="L398">        try (PreparedStatement pstmt = conn.prepareStatement(sql)) {</span>
+<span class="nc" id="L399">            pstmt.setString(1, accountId);</span>
+<span class="nc" id="L400">            ResultSet rs = pstmt.executeQuery();</span>
+<span class="nc bnc" id="L401" title="All 2 branches missed.">            if (rs.next()) {</span>
+<span class="nc" id="L402">                return rs.getInt(&quot;ACCOUNT_KEY&quot;);</span>
+            }
+<span class="nc bnc" id="L404" title="All 2 branches missed.">        }</span>
+<span class="nc" id="L405">        return 0;</span>
+    }
+
+    /**
+     * Get date key from date
+     */
+    private int getDateKey(Connection conn, java.sql.Date sqlDate) throws Exception {
+<span class="nc" id="L412">        String dateStr = new java.text.SimpleDateFormat(&quot;yyyyMMdd&quot;).format(sqlDate);</span>
+<span class="nc" id="L413">        int dateKey = Integer.parseInt(dateStr);</span>
+        
+<span class="nc" id="L415">        String sql = &quot;SELECT DATE_KEY FROM DIM_DATE WHERE DATE_KEY = ?&quot;;</span>
+<span class="nc" id="L416">        try (PreparedStatement pstmt = conn.prepareStatement(sql)) {</span>
+<span class="nc" id="L417">            pstmt.setInt(1, dateKey);</span>
+<span class="nc" id="L418">            ResultSet rs = pstmt.executeQuery();</span>
+<span class="nc bnc" id="L419" title="All 2 branches missed.">            if (rs.next()) {</span>
+<span class="nc" id="L420">                return rs.getInt(&quot;DATE_KEY&quot;);</span>
+            }
+<span class="nc bnc" id="L422" title="All 2 branches missed.">        }</span>
+<span class="nc" id="L423">        return 0;</span>
+    }
+
+    /**
+     * Data class for transaction transfers
+     */
+    private static class TransactionData {
+        String transactionId;
+        String accountFrom;
+        String accountTo;
+        java.sql.Date transactionDate;
+        double amount;
+        String status;
+        String transactionType;
+        String currency;
+        java.sql.Timestamp transactionTime;
+        String idempotencyKey;
+        String failureReason;
+        String remarks;
+
+        TransactionData(String transactionId, String accountFrom, String accountTo, 
+                       java.sql.Date transactionDate, double amount, String status,
+                       String transactionType, String currency, java.sql.Timestamp transactionTime,
+<span class="nc" id="L446">                       String idempotencyKey, String failureReason, String remarks) {</span>
+<span class="nc" id="L447">            this.transactionId = transactionId;</span>
+<span class="nc" id="L448">            this.accountFrom = accountFrom;</span>
+<span class="nc" id="L449">            this.accountTo = accountTo;</span>
+<span class="nc" id="L450">            this.transactionDate = transactionDate;</span>
+<span class="nc" id="L451">            this.amount = amount;</span>
+<span class="nc" id="L452">            this.status = status;</span>
+<span class="nc" id="L453">            this.transactionType = transactionType;</span>
+<span class="nc" id="L454">            this.currency = currency;</span>
+<span class="nc" id="L455">            this.transactionTime = transactionTime;</span>
+<span class="nc" id="L456">            this.idempotencyKey = idempotencyKey;</span>
+<span class="nc" id="L457">            this.failureReason = failureReason;</span>
+<span class="nc" id="L458">            this.remarks = remarks;</span>
+<span class="nc" id="L459">        }</span>
+    }
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.11.202310140853</span></div></body></html>

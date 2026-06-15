@@ -1,0 +1,1066 @@
+2026-02-10 15:38:20 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:38:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:38:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 4 ms
+2026-02-10 15:38:20 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:38:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:38:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:38:20 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:38:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:38:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:38:20 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:38:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:38:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:38:20 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:38:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:38:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:38:20 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:38:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:38:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:38:20 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:38:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:38:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:38:20 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:38:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:38:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:38:20 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:38:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:38:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:38:20 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:38:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:38:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:38:20 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:38:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:38:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:38:20 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:38:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:38:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:38:20 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:38:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:38:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:38:20 WARN  [main]
+                o.s.w.s.m.s.DefaultHandlerExceptionResolver.logException:227 - Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.moneytransfersystem.domain.entities.TransactionLog> com.moneytransfersystem.controllers.TransferController.transfer(com.moneytransfersystem.domain.dtos.TransferRequest): [Field error in object 'transferRequest' on field 'amount': rejected value [null]; codes [NotNull.transferRequest.amount,NotNull.amount,NotNull.java.math.BigDecimal,NotNull]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [transferRequest.amount,amount]; arguments []; default message [amount]]; default message [Amount is required]] ]
+2026-02-10 15:38:20 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:38:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:38:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:38:20 WARN  [main]
+                o.s.w.s.m.s.DefaultHandlerExceptionResolver.logException:227 - Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.moneytransfersystem.domain.entities.TransactionLog> com.moneytransfersystem.controllers.TransferController.transfer(com.moneytransfersystem.domain.dtos.TransferRequest): [Field error in object 'transferRequest' on field 'toAccountId': rejected value [null]; codes [NotBlank.transferRequest.toAccountId,NotBlank.toAccountId,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [transferRequest.toAccountId,toAccountId]; arguments []; default message [toAccountId]]; default message [To Account ID is required]] ]
+2026-02-10 15:38:20 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:38:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:38:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:38:20 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:38:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:38:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:38:20 WARN  [main]
+                o.s.w.s.m.s.DefaultHandlerExceptionResolver.logException:227 - Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.moneytransfersystem.domain.entities.TransactionLog> com.moneytransfersystem.controllers.TransferController.transfer(com.moneytransfersystem.domain.dtos.TransferRequest): [Field error in object 'transferRequest' on field 'amount': rejected value [-100.0]; codes [DecimalMin.transferRequest.amount,DecimalMin.amount,DecimalMin.java.math.BigDecimal,DecimalMin]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [transferRequest.amount,amount]; arguments []; default message [amount],true,0.01]; default message [Amount must be positive]] ]
+2026-02-10 15:38:20 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:38:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:38:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:38:20 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:38:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:38:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 1 ms
+2026-02-10 15:38:20 WARN  [main]
+                o.s.w.s.m.s.DefaultHandlerExceptionResolver.logException:227 - Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.moneytransfersystem.domain.entities.TransactionLog> com.moneytransfersystem.controllers.TransferController.transfer(com.moneytransfersystem.domain.dtos.TransferRequest): [Field error in object 'transferRequest' on field 'idempotencyKey': rejected value [null]; codes [NotBlank.transferRequest.idempotencyKey,NotBlank.idempotencyKey,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [transferRequest.idempotencyKey,idempotencyKey]; arguments []; default message [idempotencyKey]]; default message [Idempotency Key is required]] ]
+2026-02-10 15:38:21 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:38:21 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:38:21 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:38:21 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:38:21 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:38:21 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:38:21 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:38:21 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:38:21 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:38:21 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:38:21 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:38:21 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:38:21 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:38:21 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:38:21 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 1 ms
+2026-02-10 15:38:21 WARN  [main]
+                o.s.w.s.m.s.DefaultHandlerExceptionResolver.logException:227 - Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<com.moneytransfersystem.domain.entities.TransactionLog> com.moneytransfersystem.controllers.TransferController.transfer(com.moneytransfersystem.domain.dtos.TransferRequest): [Field error in object 'transferRequest' on field 'fromAccountId': rejected value [null]; codes [NotBlank.transferRequest.fromAccountId,NotBlank.fromAccountId,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [transferRequest.fromAccountId,fromAccountId]; arguments []; default message [fromAccountId]]; default message [From Account ID is required]] ]
+2026-02-10 15:38:21 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:38:21 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:38:21 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:38:21 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:38:21 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:38:21 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:38:21 ERROR [main]
+                c.m.service.AccountService.lambda$getAccount$0:61 - Account not found | accountId=d24a0aa1-fa39-464c-9e66-9376537e0f35
+2026-02-10 15:38:21 ERROR [main]
+                c.m.service.AccountService.lambda$getAccount$0:61 - Account not found | accountId=6fb54ad4-04b4-48de-899b-4073abaf28a4
+2026-02-10 15:38:21 ERROR [main]
+                c.m.service.AccountService.lambda$getAccount$0:61 - Account not found | accountId=ea76d228-fa1d-49b9-b96e-688db1e8f39f
+2026-02-10 15:38:21 ERROR [main]
+                c.m.service.AccountService.lambda$getAccount$0:61 - Account not found | accountId=c4dc2d1d-05d4-44d5-87e9-216cdbe17998
+2026-02-10 15:38:21 ERROR [main]
+                c.m.service.AccountService.lambda$getAccount$0:61 - Account not found | accountId=0fb10868-9ea3-49d2-ba3a-d0f405f1f7a5
+2026-02-10 15:38:21 ERROR [main]
+                c.m.service.AccountService.lambda$getAccount$0:61 - Account not found | accountId=a590f3a4-bbe0-4898-ba3e-58148b08d5f9
+2026-02-10 15:38:21 ERROR [main]
+                c.m.service.TransferService.validateTransfer:111 - Transfer validation failed | class=TransferService | method=validateTransfer | accountId=8b79dd6d-2372-44f4-a936-3beeab50d764 | reason=SAME_ACCOUNT
+2026-02-10 15:38:21 ERROR [main]
+                c.m.service.TransferService.lambda$transfer$0:59 - Transfer failed | class=TransferService | method=transfer | txId=9acd9134-c840-4bbc-88bc-1bab37319d70 | fromAccountId=a8039d81-cac9-48a5-8b6c-a7c509d855b5 | reason=SENDER_NOT_FOUND
+2026-02-10 15:38:21 INFO  [main]
+                c.m.service.TransferService.transfer:97 - Transfer success | class=TransferService | method=transfer | txId=aec93636-cfa4-4ee3-9067-8aa2ed66ce26 | fromAccountId=b57c3904-bf08-40b7-8092-f00ba30258fb | toAccountId=4326c3fb-4cba-492b-99c0-9706dd32fd34 | amount=100.0
+2026-02-10 15:38:21 ERROR [main]
+                c.m.service.TransferService.transfer:45 - Transfer rejected | class=TransferService | method=transfer | idempotencyKey=36d62211-9886-4f80-b29f-f2944f5f9934 | reason=DUPLICATE_TRANSACTION
+2026-02-10 15:38:21 INFO  [main]
+                c.m.service.TransferService.transfer:97 - Transfer success | class=TransferService | method=transfer | txId=d597bcbb-2c0c-4d0c-b57c-037d276aa196 | fromAccountId=248b7fa0-6a33-41a0-bb20-9a1b6819808b | toAccountId=8f7c4626-c914-4673-baa9-4d487122f3c0 | amount=100.0
+2026-02-10 15:38:21 ERROR [main]
+                c.m.service.TransferService.lambda$transfer$1:69 - Transfer failed | class=TransferService | method=transfer | txId=d7dd5e69-3b95-4ab9-a558-72a1cff9ed64 | toAccountId=25372d77-922f-422c-8596-aa6bb5a0adbe | reason=RECEIVER_NOT_FOUND
+2026-02-10 15:38:21 INFO  [main]
+                c.m.service.TransferService.transfer:97 - Transfer success | class=TransferService | method=transfer | txId=ebc0e96a-4494-4b6f-9bef-3abc6ee9309d | fromAccountId=220c6471-9412-4466-ac9b-9373054034e2 | toAccountId=f1c94467-35de-4d7b-8c2a-3c23dfcadbcb | amount=100.0
+2026-02-10 15:39:03 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:03 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:03 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 3 ms
+2026-02-10 15:39:04 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:39:04 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:39:04 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:39:04 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:39:04 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:39:04 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:39:04 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:39:04 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:39:04 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:39:04 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:39:04 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:39:04 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 1 ms
+2026-02-10 15:39:04 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:39:04 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:39:04 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:39:04 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:39:04 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 1 ms
+2026-02-10 15:39:04 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:39:04 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:39:04 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:39:04 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:39:04 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:39:04 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:39:04 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:39:05 ERROR [main]
+                c.m.service.AccountService.lambda$getAccount$0:61 - Account not found | accountId=60b8babf-0e9a-44cd-a002-308f99dedfac
+2026-02-10 15:39:05 ERROR [main]
+                c.m.service.AccountService.lambda$getAccount$0:61 - Account not found | accountId=18260dff-fbd7-4b45-a9e8-da4b21fd970a
+2026-02-10 15:39:05 ERROR [main]
+                c.m.service.AccountService.lambda$getAccount$0:61 - Account not found | accountId=6dd1c427-0c79-447e-bedc-26de13e6587f
+2026-02-10 15:39:05 ERROR [main]
+                c.m.service.AccountService.lambda$getAccount$0:61 - Account not found | accountId=fe7e94f3-c76e-46c2-9bd6-3214d293423a
+2026-02-10 15:39:05 ERROR [main]
+                c.m.service.AccountService.lambda$getAccount$0:61 - Account not found | accountId=b1889046-1c0a-46fd-af21-3099a2d13e35
+2026-02-10 15:39:05 ERROR [main]
+                c.m.service.AccountService.lambda$getAccount$0:61 - Account not found | accountId=f5115819-a8e4-40ff-904d-7b5556a2e752
+2026-02-10 15:39:05 ERROR [main]
+                c.m.service.TransferService.validateTransfer:111 - Transfer validation failed | class=TransferService | method=validateTransfer | accountId=f48e3708-4153-40a7-9e80-2cb80a26ebc4 | reason=SAME_ACCOUNT
+2026-02-10 15:39:05 ERROR [main]
+                c.m.service.TransferService.lambda$transfer$0:59 - Transfer failed | class=TransferService | method=transfer | txId=a67ed75d-252b-454f-9dd9-71dfe7e4a3f7 | fromAccountId=a55e799e-b67a-442e-88b4-78ecac9075af | reason=SENDER_NOT_FOUND
+2026-02-10 15:39:05 INFO  [main]
+                c.m.service.TransferService.transfer:97 - Transfer success | class=TransferService | method=transfer | txId=28f24ed9-0411-4603-89d1-d6dd9e0e1c29 | fromAccountId=4b0cd671-7699-442e-bcaf-c1b55a964c34 | toAccountId=a8cfa94b-c1a4-4cbc-936f-27267aff1e38 | amount=100.0
+2026-02-10 15:39:05 ERROR [main]
+                c.m.service.TransferService.transfer:45 - Transfer rejected | class=TransferService | method=transfer | idempotencyKey=d7a6b331-b8c6-4c13-8214-f099d5857cab | reason=DUPLICATE_TRANSACTION
+2026-02-10 15:39:05 INFO  [main]
+                c.m.service.TransferService.transfer:97 - Transfer success | class=TransferService | method=transfer | txId=bf98da72-3f7d-4c02-82a9-db2b36d79132 | fromAccountId=d3419de8-01cc-44d1-8e30-70476fd72803 | toAccountId=76db36d9-3699-4463-a07f-ac647f7c8e2f | amount=100.0
+2026-02-10 15:39:05 ERROR [main]
+                c.m.service.TransferService.lambda$transfer$1:69 - Transfer failed | class=TransferService | method=transfer | txId=683c0b4d-2149-47f0-8c97-96aac85f3849 | toAccountId=4b05f84c-7345-44ef-bf6c-08d694616c2b | reason=RECEIVER_NOT_FOUND
+2026-02-10 15:39:05 INFO  [main]
+                c.m.service.TransferService.transfer:97 - Transfer success | class=TransferService | method=transfer | txId=2f507698-b41c-48db-8c00-1da7b8bf907a | fromAccountId=49e8f313-df90-4eb2-ae3c-6ed4f8378692 | toAccountId=7c0fd32a-001a-43b8-9fe6-37b99bf1422c | amount=100.0
+2026-02-10 15:39:34 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:34 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:34 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 5 ms
+2026-02-10 15:39:34 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:34 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:34 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:39:34 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:34 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:34 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:39:34 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:34 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:34 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:39:34 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:34 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:34 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 2 ms
+2026-02-10 15:39:34 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:34 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:34 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:39:34 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:34 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:34 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:39:34 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:34 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:34 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:39:34 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:34 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:34 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:39:34 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:34 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:34 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:39:34 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:34 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:34 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:39:34 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:34 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:34 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:39:35 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:35 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:35 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:39:35 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:35 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:35 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 1 ms
+2026-02-10 15:39:35 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:35 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:35 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:39:35 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:35 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:35 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 1 ms
+2026-02-10 15:39:35 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:35 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:35 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:39:35 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:35 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:35 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:39:35 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:35 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:35 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:39:35 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:35 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:35 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:39:35 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:35 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:35 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:39:35 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:35 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:35 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 1 ms
+2026-02-10 15:39:35 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:35 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:35 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:39:35 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:35 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:35 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 1 ms
+2026-02-10 15:39:35 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:39:35 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:39:35 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:39:35 ERROR [main]
+                c.m.service.AccountService.lambda$getAccount$0:61 - Account not found | accountId=a4fde631-9f93-450c-a40a-4a6f93528b5c
+2026-02-10 15:39:35 ERROR [main]
+                c.m.service.AccountService.lambda$getAccount$0:61 - Account not found | accountId=99030801-a75f-46f4-bddd-ac1dc7498e0d
+2026-02-10 15:39:35 ERROR [main]
+                c.m.service.AccountService.lambda$getAccount$0:61 - Account not found | accountId=42d20657-2325-4416-a380-49cfa32c9ea1
+2026-02-10 15:39:35 ERROR [main]
+                c.m.service.AccountService.lambda$getAccount$0:61 - Account not found | accountId=d930f7cf-bab0-43cf-8cb3-97715c1126f0
+2026-02-10 15:39:35 ERROR [main]
+                c.m.service.AccountService.lambda$getAccount$0:61 - Account not found | accountId=7e841c6b-75d7-416a-a3b9-3e1280533732
+2026-02-10 15:39:35 ERROR [main]
+                c.m.service.AccountService.lambda$getAccount$0:61 - Account not found | accountId=feb64353-3613-410b-b8f1-07cecf3e9cd8
+2026-02-10 15:39:35 ERROR [main]
+                c.m.service.TransferService.validateTransfer:111 - Transfer validation failed | class=TransferService | method=validateTransfer | accountId=3c09c84f-51c4-4ebb-b1c1-ac7fac385933 | reason=SAME_ACCOUNT
+2026-02-10 15:39:35 ERROR [main]
+                c.m.service.TransferService.lambda$transfer$0:59 - Transfer failed | class=TransferService | method=transfer | txId=a1e9d0b3-b710-4833-a380-62de0d6973c2 | fromAccountId=cf851767-b822-4990-a570-71cd3101f0f3 | reason=SENDER_NOT_FOUND
+2026-02-10 15:39:35 INFO  [main]
+                c.m.service.TransferService.transfer:97 - Transfer success | class=TransferService | method=transfer | txId=fa675b8b-2884-48db-b04c-93439847fd96 | fromAccountId=59e1421b-c426-4565-a76d-77504c0da325 | toAccountId=c61ee91d-0bc4-432a-b255-7b52ada29988 | amount=100.0
+2026-02-10 15:39:35 ERROR [main]
+                c.m.service.TransferService.transfer:45 - Transfer rejected | class=TransferService | method=transfer | idempotencyKey=e238da8b-4251-49a7-b204-a2c9e6b4902b | reason=DUPLICATE_TRANSACTION
+2026-02-10 15:39:35 INFO  [main]
+                c.m.service.TransferService.transfer:97 - Transfer success | class=TransferService | method=transfer | txId=4c0b7d61-63a8-4e20-ba76-f7a2bf433046 | fromAccountId=23c94f55-c332-4dd6-b9d2-aac8b828cc70 | toAccountId=a78eff95-48cd-49b3-93a7-07e5eb4dbd03 | amount=100.0
+2026-02-10 15:39:35 ERROR [main]
+                c.m.service.TransferService.lambda$transfer$1:69 - Transfer failed | class=TransferService | method=transfer | txId=c3b91d6b-1074-49f8-b77d-ef0dec6e58d3 | toAccountId=5f77f20f-2bec-4e3c-ab3a-dde6b29a1771 | reason=RECEIVER_NOT_FOUND
+2026-02-10 15:39:35 INFO  [main]
+                c.m.service.TransferService.transfer:97 - Transfer success | class=TransferService | method=transfer | txId=b10e7c5e-a71b-45cb-9346-a95e4c5f6491 | fromAccountId=2f3d6576-0898-4422-9fa0-f641c6c6c593 | toAccountId=75bbf229-541f-49bd-83d5-71f81798f63b | amount=100.0
+2026-02-10 15:40:16 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:40:16 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:40:16 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 3 ms
+2026-02-10 15:40:16 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:40:16 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:40:16 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:40:16 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:40:16 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:40:16 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:40:16 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:40:16 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:40:16 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:40:16 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:40:16 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:40:16 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 1 ms
+2026-02-10 15:40:16 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:40:16 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:40:16 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:40:16 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:40:16 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:40:16 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:40:16 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:40:16 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:40:16 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:40:16 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:40:16 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:40:16 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:40:16 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:40:16 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:40:16 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:40:16 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:40:16 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:40:16 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 1 ms
+2026-02-10 15:40:17 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:40:17 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:40:17 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:40:17 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:40:17 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:40:17 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:40:17 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:40:17 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:40:17 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:40:17 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:40:17 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:40:17 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:40:17 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:40:17 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:40:17 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:40:17 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:40:17 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:40:17 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:40:17 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:40:17 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:40:17 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:40:17 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:40:17 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:40:17 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:40:17 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:40:17 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:40:17 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:40:17 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:40:17 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:40:17 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:40:17 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:40:17 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:40:17 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:40:17 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:40:17 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:40:17 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:40:17 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:40:17 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:40:17 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:40:17 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:40:17 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:40:17 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:40:17 ERROR [main]
+                c.m.service.AccountService.lambda$getAccount$0:61 - Account not found | accountId=372cafe1-0379-48ec-bc96-018436bef769
+2026-02-10 15:40:17 ERROR [main]
+                c.m.service.AccountService.lambda$getAccount$0:61 - Account not found | accountId=52817755-3167-48f5-9b33-6c630afb1c13
+2026-02-10 15:40:17 ERROR [main]
+                c.m.service.AccountService.lambda$getAccount$0:61 - Account not found | accountId=6dd4c1f5-ab2d-4922-997d-09a047da1d9f
+2026-02-10 15:40:17 ERROR [main]
+                c.m.service.AccountService.lambda$getAccount$0:61 - Account not found | accountId=eb7ac92f-05fd-43b0-8096-facd59a73d95
+2026-02-10 15:40:17 ERROR [main]
+                c.m.service.AccountService.lambda$getAccount$0:61 - Account not found | accountId=737bcfb9-3284-4081-aea0-b5d858aaa578
+2026-02-10 15:40:17 ERROR [main]
+                c.m.service.AccountService.lambda$getAccount$0:61 - Account not found | accountId=67dbbb38-cd86-48a5-8e48-2f46ae3204cb
+2026-02-10 15:40:18 ERROR [main]
+                c.m.service.TransferService.validateTransfer:111 - Transfer validation failed | class=TransferService | method=validateTransfer | accountId=48994010-4f1b-46d0-9116-a94d97140e74 | reason=SAME_ACCOUNT
+2026-02-10 15:40:18 ERROR [main]
+                c.m.service.TransferService.lambda$transfer$0:59 - Transfer failed | class=TransferService | method=transfer | txId=dfbe690a-ecb1-401f-8935-493876984e42 | fromAccountId=cc07bf98-4241-4fd6-9c19-05aa16c71544 | reason=SENDER_NOT_FOUND
+2026-02-10 15:40:18 INFO  [main]
+                c.m.service.TransferService.transfer:97 - Transfer success | class=TransferService | method=transfer | txId=5b6559d5-356e-4439-9d9c-2587d5c95831 | fromAccountId=17f22ff9-ff51-4b12-a616-64d489fd7ca7 | toAccountId=2a1202a0-7575-4e9d-9d50-a153728ebbcc | amount=100.0
+2026-02-10 15:40:18 ERROR [main]
+                c.m.service.TransferService.transfer:45 - Transfer rejected | class=TransferService | method=transfer | idempotencyKey=b2030ea3-f049-4fd4-a36c-e248b4864413 | reason=DUPLICATE_TRANSACTION
+2026-02-10 15:40:18 INFO  [main]
+                c.m.service.TransferService.transfer:97 - Transfer success | class=TransferService | method=transfer | txId=8e2af8b2-33a1-438b-a76f-de32ac69ca84 | fromAccountId=d1f52129-1353-4ed2-82af-7424a4410445 | toAccountId=245c9af2-8052-4b67-8f54-7be165ad7607 | amount=100.0
+2026-02-10 15:40:18 ERROR [main]
+                c.m.service.TransferService.lambda$transfer$1:69 - Transfer failed | class=TransferService | method=transfer | txId=e92ae873-6fce-447c-87d4-664111876ee4 | toAccountId=018e1c77-02ca-4ccb-882b-22cd76f8191b | reason=RECEIVER_NOT_FOUND
+2026-02-10 15:40:18 INFO  [main]
+                c.m.service.TransferService.transfer:97 - Transfer success | class=TransferService | method=transfer | txId=b4bb935b-d0be-4e36-a0b2-1205e93d217e | fromAccountId=e605b970-1cf4-41ba-a963-a5eefd85f0f0 | toAccountId=b4939f3e-34e3-4eaa-913f-1d5e097d3f86 | amount=100.0
+2026-02-10 15:47:04 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:47:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:47:04 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 7 ms
+2026-02-10 15:47:05 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:47:05 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:47:05 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:47:05 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:47:05 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:47:05 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:47:05 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:47:05 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:47:05 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 1 ms
+2026-02-10 15:47:05 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:47:05 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:47:05 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:47:05 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:47:05 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:47:05 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:47:05 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:47:05 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:47:05 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:47:05 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:47:05 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:47:05 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:47:05 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:47:05 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:47:05 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:47:05 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:47:05 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:47:05 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 1 ms
+2026-02-10 15:47:05 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:47:05 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:47:05 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 1 ms
+2026-02-10 15:47:05 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:47:05 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:47:05 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:47:05 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:47:05 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:47:05 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:47:05 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:47:05 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:47:05 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:47:05 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:47:05 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:47:05 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:47:05 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:47:05 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:47:05 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:47:05 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:47:05 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:47:05 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:47:06 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:47:06 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:47:06 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:47:06 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:47:06 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:47:06 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 1 ms
+2026-02-10 15:47:06 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:47:06 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:47:06 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:47:06 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:47:06 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:47:06 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:47:06 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:47:06 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:47:06 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 1 ms
+2026-02-10 15:47:06 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:47:06 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:47:06 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:47:06 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:47:06 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:47:06 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:47:06 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 15:47:06 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 15:47:06 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 15:47:06 ERROR [main]
+                c.m.service.AccountService.lambda$getAccount$0:61 - Account not found | accountId=65659224-3bb3-4752-b006-27684f354f2f
+2026-02-10 15:47:06 ERROR [main]
+                c.m.service.AccountService.lambda$getAccount$0:61 - Account not found | accountId=9bd07608-4c41-4fdb-891a-f800f0365481
+2026-02-10 15:47:06 ERROR [main]
+                c.m.service.AccountService.lambda$getAccount$0:61 - Account not found | accountId=ea45a0ae-0f50-4226-9684-d7c32114b37a
+2026-02-10 15:47:06 ERROR [main]
+                c.m.service.AccountService.lambda$getAccount$0:61 - Account not found | accountId=b201ba55-5c58-49d4-b0ae-a3a11c8eee52
+2026-02-10 15:47:06 ERROR [main]
+                c.m.service.AccountService.lambda$getAccount$0:61 - Account not found | accountId=856ebf3b-e106-48a9-a72e-8cc67222c6b2
+2026-02-10 15:47:06 ERROR [main]
+                c.m.service.AccountService.lambda$getAccount$0:61 - Account not found | accountId=b3d06d83-574d-48f6-99a0-1704de6296fa
+2026-02-10 15:47:06 ERROR [main]
+                c.m.service.TransferService.validateTransfer:111 - Transfer validation failed | class=TransferService | method=validateTransfer | accountId=40441230-01a8-44c3-9da8-29c70d0e9dfe | reason=SAME_ACCOUNT
+2026-02-10 15:47:06 ERROR [main]
+                c.m.service.TransferService.lambda$transfer$0:59 - Transfer failed | class=TransferService | method=transfer | txId=00580f1b-72c0-486f-8d16-7df11673fdbd | fromAccountId=3a6c2dfb-4627-4e2d-ac62-df00e0ad41e4 | reason=SENDER_NOT_FOUND
+2026-02-10 15:47:06 INFO  [main]
+                c.m.service.TransferService.transfer:97 - Transfer success | class=TransferService | method=transfer | txId=71ccece5-d254-45e6-b36f-e72de5b382c3 | fromAccountId=a6918c2a-1d28-4708-9774-d9a04476abb1 | toAccountId=0d1714f3-ddf3-4d0a-8876-79f0c68b2026 | amount=100.0
+2026-02-10 15:47:06 ERROR [main]
+                c.m.service.TransferService.transfer:45 - Transfer rejected | class=TransferService | method=transfer | idempotencyKey=eab3e452-2fac-45d8-85e9-df3f5f8888fe | reason=DUPLICATE_TRANSACTION
+2026-02-10 15:47:06 INFO  [main]
+                c.m.service.TransferService.transfer:97 - Transfer success | class=TransferService | method=transfer | txId=b51496f0-24ae-45af-a12b-17eb20b429db | fromAccountId=6a8c374c-6c2c-4c77-9ecd-e5ae0cb39229 | toAccountId=4ed9f763-9820-4812-b373-d552339466d2 | amount=100.0
+2026-02-10 15:47:06 ERROR [main]
+                c.m.service.TransferService.lambda$transfer$1:69 - Transfer failed | class=TransferService | method=transfer | txId=4356cb05-e047-4114-894e-82d9d200580f | toAccountId=ecfb6817-824b-4d50-9602-8686a68fb9c6 | reason=RECEIVER_NOT_FOUND
+2026-02-10 15:47:06 INFO  [main]
+                c.m.service.TransferService.transfer:97 - Transfer success | class=TransferService | method=transfer | txId=9be2bc36-3f2e-49e4-a9b4-8a36e4d850dc | fromAccountId=adb54449-2da3-4570-9cec-86e81a92179d | toAccountId=51705fe3-f577-4b53-9903-b9c9296aeeb9 | amount=100.0
+2026-02-10 16:00:20 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 16:00:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 16:00:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 4 ms
+2026-02-10 16:00:20 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 16:00:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 16:00:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 16:00:20 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 16:00:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 16:00:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 16:00:20 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 16:00:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 16:00:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 16:00:20 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 16:00:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 16:00:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 16:00:20 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 16:00:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 16:00:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 16:00:20 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 16:00:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 16:00:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 1 ms
+2026-02-10 16:00:20 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 16:00:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 16:00:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 16:00:20 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 16:00:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 16:00:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 16:00:20 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 16:00:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 16:00:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 16:00:20 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 16:00:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 16:00:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 1 ms
+2026-02-10 16:00:20 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 16:00:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 16:00:20 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 16:00:21 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 16:00:21 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 16:00:21 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 16:00:21 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 16:00:21 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 16:00:21 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 16:00:21 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 16:00:21 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 16:00:21 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 16:00:21 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 16:00:21 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 16:00:21 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 16:00:21 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 16:00:21 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 16:00:21 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 16:00:21 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 16:00:21 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 16:00:21 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 16:00:21 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 16:00:21 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 16:00:21 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 16:00:21 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 16:00:21 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 16:00:21 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 16:00:21 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 16:00:21 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 16:00:21 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 16:00:21 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 16:00:21 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 16:00:21 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 16:00:21 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 16:00:21 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 16:00:21 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 16:00:21 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 16:00:21 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 16:00:21 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 16:00:21 INFO  [main]
+                o.s.mock.web.MockServletContext.log:435 - Initializing Spring TestDispatcherServlet ''
+2026-02-10 16:00:21 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:532 - Initializing Servlet ''
+2026-02-10 16:00:21 INFO  [main]
+                o.s.t.w.s.TestDispatcherServlet.initServletBean:554 - Completed initialization in 0 ms
+2026-02-10 16:00:21 ERROR [main]
+                c.m.service.AccountService.lambda$getAccount$0:61 - Account not found | accountId=85e798b3-2329-4c3f-818e-54e82ee96a75
+2026-02-10 16:00:21 ERROR [main]
+                c.m.service.AccountService.lambda$getAccount$0:61 - Account not found | accountId=139c9886-b019-4fdd-b56d-1c3d366483d6
+2026-02-10 16:00:21 ERROR [main]
+                c.m.service.AccountService.lambda$getAccount$0:61 - Account not found | accountId=5f2f7b91-0daa-418d-9b4a-382c891cb979
+2026-02-10 16:00:21 ERROR [main]
+                c.m.service.AccountService.lambda$getAccount$0:61 - Account not found | accountId=bf4a8577-e694-42ba-9851-6f222b9eb733
+2026-02-10 16:00:21 ERROR [main]
+                c.m.service.AccountService.lambda$getAccount$0:61 - Account not found | accountId=6035a7b5-c6da-4a84-9d99-81af9fd15f8a
+2026-02-10 16:00:21 ERROR [main]
+                c.m.service.AccountService.lambda$getAccount$0:61 - Account not found | accountId=abba603c-0025-43af-9761-67c0123f79b8
+2026-02-10 16:00:21 ERROR [main]
+                c.m.service.TransferService.validateTransfer:111 - Transfer validation failed | class=TransferService | method=validateTransfer | accountId=fbc84a45-97bf-41ad-98a0-bb2de1e29ca9 | reason=SAME_ACCOUNT
+2026-02-10 16:00:21 ERROR [main]
+                c.m.service.TransferService.lambda$transfer$0:59 - Transfer failed | class=TransferService | method=transfer | txId=73d0ce60-0ebf-4f9c-992a-5d712b82cf98 | fromAccountId=9012b553-148a-418c-b0c4-279fa21d6098 | reason=SENDER_NOT_FOUND
+2026-02-10 16:00:21 INFO  [main]
+                c.m.service.TransferService.transfer:97 - Transfer success | class=TransferService | method=transfer | txId=deaf670e-ce5f-4541-bbf9-6e7b14b737ae | fromAccountId=aa5b98ed-164b-4b88-86ee-3da224e6b8b0 | toAccountId=afcc01b6-1a99-49ef-9e09-a9407351e5bc | amount=100.0
+2026-02-10 16:00:21 ERROR [main]
+                c.m.service.TransferService.transfer:45 - Transfer rejected | class=TransferService | method=transfer | idempotencyKey=206053fe-b74f-4ec7-9d43-a99e38882b7b | reason=DUPLICATE_TRANSACTION
+2026-02-10 16:00:21 INFO  [main]
+                c.m.service.TransferService.transfer:97 - Transfer success | class=TransferService | method=transfer | txId=92e48061-4736-496c-9343-524856f8abb8 | fromAccountId=bc103373-a395-4276-a00c-b552cfd49368 | toAccountId=31888fee-3cd6-4494-ba06-1d9f3a7baca0 | amount=100.0
+2026-02-10 16:00:22 ERROR [main]
+                c.m.service.TransferService.lambda$transfer$1:69 - Transfer failed | class=TransferService | method=transfer | txId=b311f5a8-944f-4cdf-8b1d-d7211bf45778 | toAccountId=12144113-f097-4243-8a26-fecc61f6d4a3 | reason=RECEIVER_NOT_FOUND
+2026-02-10 16:00:22 INFO  [main]
+                c.m.service.TransferService.transfer:97 - Transfer success | class=TransferService | method=transfer | txId=66a3c0c9-f9fb-42f2-96a0-cd8deb622d65 | fromAccountId=8b407360-7c29-4303-a227-64bab1892e11 | toAccountId=9dd0a94a-c7e7-4d56-b427-907d43a529af | amount=100.0
