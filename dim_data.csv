@@ -1,0 +1,13 @@
+name,type,kind,null?,default,primary key,unique key,check,expression,comment,policy name,privacy domain
+DATE_KEY,"NUMBER(38,0)",COLUMN,N,,Y,N,,,,,
+FULL_DATE,DATE,COLUMN,N,,N,Y,,,,,
+DAY,"NUMBER(38,0)",COLUMN,N,,N,N,,,,,
+MONTH,"NUMBER(38,0)",COLUMN,N,,N,N,,,,,
+YEAR,"NUMBER(38,0)",COLUMN,N,,N,N,,,,,
+QUARTER,"NUMBER(38,0)",COLUMN,N,,N,N,,,,,
+DAY_NAME,VARCHAR(16777216),COLUMN,N,,N,N,,,,,
+MONTH_NAME,VARCHAR(16777216),COLUMN,N,,N,N,,,,,
+IS_WEEKEND,BOOLEAN,COLUMN,N,,N,N,,,,,
+IS_HOLIDAY,BOOLEAN,COLUMN,Y,FALSE,N,N,,,,,
+WEEK_NUMBER,"NUMBER(38,0)",COLUMN,N,,N,N,,,,,
+FISCAL_YEAR,"NUMBER(38,0)",COLUMN,Y,,N,N,,,,,
